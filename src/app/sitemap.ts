@@ -1,5 +1,6 @@
 import { MetadataRoute } from "next";
 import blogContent from "@/app/content/blog.json";
+import portfolioContent from "@/app/content/portfolio.json";
 
 const BASE = "https://rudramdata.com";
 const CITIES = ["perth", "sydney", "melbourne", "brisbane", "adelaide"] as const;
@@ -45,10 +46,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly" as const,
   }));
 
+  /* ── Portfolio case studies ──────────────────────────── */
+  const projects: MetadataRoute.Sitemap = portfolioContent.projects.map((p) => ({
+    url: `${BASE}/portfolio/${p.slug}`,
+    priority: 0.75,
+    changeFrequency: "monthly" as const,
+  }));
+
   return [
     ...core,
     ...services,
     ...cities,
     ...posts,
+    ...projects,
   ].map((entry) => ({ lastModified: now, ...entry }));
 }

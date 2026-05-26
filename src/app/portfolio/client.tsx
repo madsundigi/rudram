@@ -89,9 +89,10 @@ export default function PortfolioClient() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-8">
             {filtered.map((project) => (
-              <Card key={project.slug} className="glass-morphic border border-primary/20 card-glow overflow-hidden flex flex-col group">
+              <Card key={project.slug} className="glass-morphic border border-primary/20 card-glow overflow-hidden flex flex-col group hover:border-primary/50 transition-colors">
                 {/* Visual header */}
-                <div className={`relative h-48 bg-gradient-to-br ${gradientMap[project.gradient] || "from-primary/20 to-accent/20"} flex items-center justify-center overflow-hidden`}>
+                <Link href={`/portfolio/${project.slug}`} className="block">
+                <div className={`relative h-48 bg-gradient-to-br ${gradientMap[project.gradient] || "from-primary/20 to-accent/20"} flex items-center justify-center overflow-hidden cursor-pointer`}>
                   <div className="absolute inset-0 opacity-10 bg-[url('/grid.svg')] bg-repeat" />
                   <div className="text-center space-y-2 z-10 px-4">
                     <div className="text-4xl font-black text-foreground/20 tracking-tighter leading-none">
@@ -110,6 +111,7 @@ export default function PortfolioClient() {
                     <MapPin className="h-3 w-3" /> {project.location}
                   </div>
                 </div>
+                </Link>
 
                 <CardContent className="flex flex-col flex-1 p-6 space-y-4">
                   {/* Title & industry */}
@@ -152,11 +154,11 @@ export default function PortfolioClient() {
                   <div className="flex items-center justify-between pt-2 border-t border-primary/20 mt-auto">
                     <div className="flex items-center gap-1.5 text-xs text-muted-foreground">
                       <Zap className="h-3.5 w-3.5 text-accent" />
-                      <span>{project.package}</span>
+                      <span>{project.package} — {(project as any).price}</span>
                     </div>
-                    <Link href="/contact">
+                    <Link href={`/portfolio/${project.slug}`}>
                       <Button size="sm" variant="outline" className="border-primary/30 hover:bg-primary/10 text-xs gap-1">
-                        Get Similar <ArrowRight className="h-3 w-3" />
+                        View Case Study <ArrowRight className="h-3 w-3" />
                       </Button>
                     </Link>
                   </div>
