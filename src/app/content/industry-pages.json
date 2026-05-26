@@ -1,0 +1,505 @@
+{
+  "web-trades": {
+    "meta": {
+      "title": "Tradie & Construction Website Design Perth | Web Development for Tradies | Rudram",
+      "description": "Professional websites for Perth tradies, plumbers, electricians, builders & construction companies. Fixed-price from $1,499. Rank on Google, get more jobs. Australian-built, mobile-first.",
+      "keywords": ["tradie website design Perth", "plumber website Perth", "electrician website WA", "builder website Australia", "tradie website design Australia", "construction company website Perth", "trade business website design"]
+    },
+    "breadcrumb": [
+      { "label": "Services", "href": "/services" },
+      { "label": "Web Development", "href": "/services/web-development" },
+      { "label": "Trades & Construction", "href": "/services/web-development/trades" }
+    ],
+    "hero": {
+      "badge": "Industry Specialist — Trades & Construction",
+      "headline": "Tradie Websites That Book More Jobs",
+      "subheadline": "Your competitors are getting calls from Google — you're getting them from word of mouth alone. We fix that. Professional tradie websites from $1,499, built to rank in your Perth suburb and turn searchers into booked jobs.",
+      "stat1": { "value": "3–5×", "label": "More online enquiries within 90 days" },
+      "stat2": { "value": "$1,499", "label": "Fixed price — Web Starter for sole traders" },
+      "stat3": { "value": "7 days", "label": "Average launch time" }
+    },
+    "painPoints": {
+      "headline": "Sound Familiar?",
+      "items": [
+        { "icon": "Search", "title": "Invisible on Google", "description": "When a Perth homeowner searches 'plumber near me' or 'electrician Joondalup', your competitors show up — and you don't. Every search you miss is a job going to someone else." },
+        { "icon": "Phone", "title": "Relying on Word of Mouth Alone", "description": "Word of mouth is great — but it caps your growth. Saturdays shouldn't determine how busy you are on Tuesdays. A website runs 24/7 even when you're on site." },
+        { "icon": "Image", "title": "No Way to Show Your Work", "description": "You've done exceptional work across Perth, but there's nowhere for a potential customer to see it. A gallery of real jobs builds trust before you even answer the phone." },
+        { "icon": "Star", "title": "Can't Get Google Reviews Easily", "description": "Reviews are everything in trades. We build a review request system directly into your website so satisfied clients can leave a Google review in two taps." }
+      ]
+    },
+    "solutions": {
+      "headline": "What We Build for Tradies",
+      "items": [
+        { "title": "Google-Ranked Tradie Website", "description": "A fast, mobile-first website targeting your specific trade and suburb. We research the exact keywords your future customers are using and build your content around them.", "features": ["Keyword-targeted by trade (plumber, electrician, builder, etc.)", "Suburb-specific SEO for up to 10 Perth postcodes", "Google Business Profile integration & optimisation", "Core Web Vitals optimised — loads under 2 seconds"] },
+        { "title": "Job Enquiry & Quote System", "description": "Capture leads 24/7 with a smart enquiry form that asks the right questions upfront — so you get quality leads, not time-wasters.", "features": ["Mobile-friendly enquiry form", "Automated email notification to your phone", "Quote request form with job details", "WhatsApp / Call Now CTAs on every page"] },
+        { "title": "Work Gallery & Social Proof", "description": "A professional photo gallery of your best jobs, before & after comparisons, and automated Google review requests — your reputation, working for you online.", "features": ["Project photo gallery", "Before & after sliders", "Google review request automation", "Video embed support for YouTube walkthroughs"] }
+      ]
+    },
+    "recommendedPackage": {
+      "name": "Web Starter",
+      "price": "$1,499",
+      "priceNote": "Fixed price, no lock-in",
+      "who": "Sole traders, one-person operators",
+      "features": ["5-page mobile-first site", "Trade-specific SEO for 10 Perth suburbs", "Job enquiry & quote form", "Google Maps + Business Profile integration", "Photo gallery", "3 months free support"],
+      "upgrade": { "name": "Web Business", "price": "$3,999", "who": "Companies with 3+ tradies or multiple trade types", "extra": "Adds booking system, blog for ongoing SEO, city-wide suburb pages, and live lead dashboard" },
+      "cta": { "text": "Get My Free Quote", "href": "/contact" }
+    },
+    "outcomes": [
+      { "metric": "3–5×", "label": "More online enquiries within 90 days for most tradie clients" },
+      { "metric": "Top 3", "label": "Google ranking for suburb + trade keyword combinations" },
+      { "metric": "7 days", "label": "Average launch time from brief to live website" },
+      { "metric": "$0", "label": "Lock-in fees — you own your website outright" }
+    ],
+    "testimonial": {
+      "quote": "Before Rudram, I had zero online presence. Within 6 weeks of launching, I was ranking on the first page for 'plumber Joondalup' and getting 3–4 new enquiries a week directly from the website. Best investment I've made for the business.",
+      "name": "Dave S.",
+      "role": "Owner",
+      "company": "Perth Plumbing Services, WA"
+    },
+    "faq": [
+      { "question": "Do tradies really need a website in 2025?", "answer": "Absolutely. 97% of Australians search online before hiring a tradie. If you don't have a website — or have one that doesn't rank on Google — you're invisible to anyone who isn't already a referral. A $1,499 website that generates 3 extra jobs a month pays for itself in the first week." },
+      { "question": "Will my website rank in my specific Perth suburb?", "answer": "Yes — that's our core focus. We build suburb-targeted pages for your trade. If you're a plumber based in Joondalup, we'll optimise your site for 'plumber Joondalup', 'plumber Wanneroo', 'plumber Duncraig' and surrounding suburbs — wherever you work." },
+      { "question": "I'm not tech-savvy. Can I update my own website?", "answer": "Yes. Our Web Business package includes a CMS so you can update photos, add new projects, and change text without touching code. Or just send us a message and we'll update it for you during your 3-month free support period." },
+      { "question": "How long does it take to build a tradie website?", "answer": "Our Web Starter for tradies is typically live in 7–10 business days from the day we receive your content (photos, business details). We'll guide you through exactly what we need." },
+      { "question": "Can you also handle my Google Business Profile?", "answer": "Yes. Every package includes Google Business Profile setup or optimisation — correct categories, photos, service areas, review response templates. This alone can get you into the Google Maps 3-pack for your trade." }
+    ],
+    "cta": {
+      "headline": "Ready to Start Getting Jobs from Google?",
+      "subheadline": "Get a fixed-price quote in 24 hours. No obligation — just straight answers from a Perth-based team that understands your trade.",
+      "primaryCta": { "text": "Get My Free Quote", "href": "/contact" },
+      "secondaryCta": { "text": "See Our Work", "href": "/portfolio" }
+    }
+  },
+
+  "web-healthcare": {
+    "meta": {
+      "title": "Healthcare Website Design Perth | Clinics, Physio, Dentist & Allied Health | Rudram",
+      "description": "AHPRA-compliant websites for Perth clinics, physiotherapists, dentists, GPs and allied health professionals. Online booking, suburb SEO, patient portals. From $3,999. Australian-built.",
+      "keywords": ["healthcare website Perth", "medical practice website design", "physio website Australia", "dental website design Perth", "GP clinic website Perth", "allied health website development", "healthcare web developer Australia"]
+    },
+    "breadcrumb": [
+      { "label": "Services", "href": "/services" },
+      { "label": "Web Development", "href": "/services/web-development" },
+      { "label": "Healthcare & Allied Health", "href": "/services/web-development/healthcare" }
+    ],
+    "hero": {
+      "badge": "Industry Specialist — Healthcare & Allied Health",
+      "headline": "Healthcare Websites That Attract New Patients",
+      "subheadline": "Your reception is fielding 60 calls a day for appointments that could be booked online. Your new patients are finding your competitor on Google instead. We fix both — AHPRA-compliant websites with online booking, suburb SEO, and practitioner profiles that convert.",
+      "stat1": { "value": "28%", "label": "Average reduction in no-show appointments" },
+      "stat2": { "value": "35%", "label": "More new patient enquiries within 60 days" },
+      "stat3": { "value": "24/7", "label": "Online booking — no more reception bottleneck" }
+    },
+    "painPoints": {
+      "headline": "Challenges We Hear From Healthcare Practices Every Week",
+      "items": [
+        { "icon": "Phone", "title": "Reception Overwhelmed With Booking Calls", "description": "Your team spends 40% of their day answering calls for appointments that could self-serve online. That time costs money and limits how many patients you can actually see." },
+        { "icon": "MapPin", "title": "Only Attracting Patients Within 2km", "description": "Without suburb-specific SEO, patients in Rockingham, Baldivis, or Ellenbrook who need your specialty never find you — even if you're the best in Perth." },
+        { "icon": "Shield", "title": "AHPRA Compliance Uncertainty", "description": "Using before/after photos, testimonials, or certain claims can breach AHPRA advertising guidelines. Most web developers don't know this. We do — and build content around the rules." },
+        { "icon": "Users", "title": "Practitioners Not Showcased Properly", "description": "Patients choose a practitioner, not just a clinic. Individual practitioner profiles with specialties, qualifications, and approachable photos dramatically improve conversion." }
+      ]
+    },
+    "solutions": {
+      "headline": "What We Build for Healthcare Practices",
+      "items": [
+        { "title": "AHPRA-Compliant Website", "description": "Every page of content is written and structured to comply with AHPRA's advertising guidelines for regulated health practitioners — no ambiguous claims, no illegal testimonials.", "features": ["AHPRA advertising guideline compliance", "Service descriptions using compliant language", "Privacy Policy & Terms built-in", "Medicare & private health fund information pages"] },
+        { "title": "Online Booking Integration", "description": "Connect Calendly, HotDoc, or your existing booking system directly into your website so patients can self-serve 24/7 — reducing reception calls by up to 40%.", "features": ["Calendly, HotDoc, or custom booking integration", "Service-specific booking flows", "Automated confirmation emails", "Cancellation & reschedule links"] },
+        { "title": "Suburb-Specific Patient Acquisition", "description": "We create dedicated landing pages targeting patients in specific suburbs around your clinic — Fremantle, Cockburn, Jandakot, or wherever your growth area is.", "features": ["Up to 10 suburb-specific SEO pages", "Google Maps & Business Profile optimisation", "New patient registration forms", "Patient FAQ pages reducing admin calls"] }
+      ]
+    },
+    "recommendedPackage": {
+      "name": "Web Business",
+      "price": "$3,999",
+      "priceNote": "Fixed price, no lock-in",
+      "who": "Clinics, allied health practices, specialists",
+      "features": ["Up to 15 AHPRA-compliant pages", "Online booking integration", "Practitioner profiles", "Up to 10 suburb SEO pages", "Patient FAQ & resource pages", "Google Business Profile optimisation", "3 months priority support"],
+      "upgrade": { "name": "Web Enterprise", "price": "From $8,999", "who": "Multi-location practices or those needing a patient portal", "extra": "Adds patient login portal, multi-location pages, telehealth booking, and referral management" },
+      "cta": { "text": "Get My Free Quote", "href": "/contact" }
+    },
+    "outcomes": [
+      { "metric": "28%", "label": "Average reduction in no-show appointments after online booking launch" },
+      { "metric": "35%", "label": "More new patient enquiries within 60 days of launch" },
+      { "metric": "40%", "label": "Reduction in reception time spent on booking calls" },
+      { "metric": "100%", "label": "AHPRA advertising guideline compliance — guaranteed" }
+    ],
+    "testimonial": {
+      "quote": "We were losing new patients to clinics with better websites. After Rudram launched our new site with online booking and suburb pages for Cockburn and Fremantle, we saw a 35% jump in new patient enquiries within the first two months. Reception staff are much less stressed now too.",
+      "name": "Dr. Priya M.",
+      "role": "Principal Physiotherapist",
+      "company": "Southern Perth Allied Health, WA"
+    },
+    "faq": [
+      { "question": "What are the AHPRA advertising rules for healthcare websites?", "answer": "AHPRA prohibits testimonials that claim or imply a specific outcome, before/after photos for most health services, and making comparative claims about competitors. We write all content to comply — so you can focus on patients, not compliance risk." },
+      { "question": "Which online booking system do you recommend?", "answer": "We integrate with HotDoc, Calendly, Power Diary, Cliniko, and most booking platforms. If you already use one, we'll connect it seamlessly. If you're starting fresh, we'll recommend the best fit for your practice size and patient volume." },
+      { "question": "Can you create pages for each of our practitioners?", "answer": "Yes — practitioner profile pages with photo, qualifications, specialty areas, and a direct booking link are included in our Web Business package. Patients convert 40% better when they feel like they already know their practitioner before the first appointment." },
+      { "question": "How do you target patients in specific Perth suburbs?", "answer": "We create suburb-specific landing pages — e.g. 'Physiotherapy Cockburn', 'Physio Fremantle' — that target patients searching for your service in their area. These pages rank independently on Google and bring in patients who would never have found your main website." },
+      { "question": "Can you integrate with Medicare or private health fund information?", "answer": "Yes. We create structured Medicare and private health insurance information pages that answer common patient questions — reducing reception calls and improving conversion for patients who would otherwise be unsure of their costs." }
+    ],
+    "cta": {
+      "headline": "Ready to Attract More New Patients — Without More Reception Stress?",
+      "subheadline": "Fixed-price quote in 24 hours. We understand healthcare compliance, booking systems, and suburb SEO — so you don't have to.",
+      "primaryCta": { "text": "Get My Free Quote", "href": "/contact" },
+      "secondaryCta": { "text": "See Our Work", "href": "/portfolio" }
+    }
+  },
+
+  "web-real-estate": {
+    "meta": {
+      "title": "Real Estate Website Development Perth | Property Portals & Agent Websites | Rudram",
+      "description": "Custom real estate websites for Perth agents, boutique agencies & property developers. Suburb landing pages, lead automation, listing integration. From $3,999. Australian-built.",
+      "keywords": ["real estate website Perth", "property website developer Australia", "real estate agent website design", "suburb landing pages Perth", "property developer website", "real estate web developer WA"]
+    },
+    "breadcrumb": [
+      { "label": "Services", "href": "/services" },
+      { "label": "Web Development", "href": "/services/web-development" },
+      { "label": "Real Estate & Property", "href": "/services/web-development/real-estate" }
+    ],
+    "hero": {
+      "badge": "Industry Specialist — Real Estate & Property",
+      "headline": "Real Estate Websites That Generate Leads 24/7",
+      "subheadline": "REA and Domain bring volume — but they own your leads. A custom real estate website puts you in control: suburb rankings, automated lead routing, and a performance dashboard so you know exactly what's working.",
+      "stat1": { "value": "50%", "label": "Faster lead response with automated routing" },
+      "stat2": { "value": "12+", "label": "Suburb-specific pages ranking on Google" },
+      "stat3": { "value": "100%", "label": "Lead ownership — no platform dependency" }
+    },
+    "painPoints": {
+      "headline": "What We Hear From Perth Real Estate Agents",
+      "items": [
+        { "icon": "DollarSign", "title": "Paying REA & Domain Forever Without Building Your Own Brand", "description": "You're spending thousands per month on listing portals that own the relationship with your leads. A suburb-ranked website means buyers and sellers come directly to you." },
+        { "icon": "Inbox", "title": "Agents Manually Managing Leads via Email", "description": "Leads land in a shared inbox, get forwarded, sometimes fall through the cracks. Automated lead routing ensures the right agent sees the right enquiry within minutes." },
+        { "icon": "BarChart", "title": "No Visibility Into What's Working", "description": "Which suburb pages are generating enquiries? Which properties get the most views? Without a data dashboard, you're flying blind on your marketing spend." },
+        { "icon": "Globe", "title": "No Google Rankings for Specific Suburbs", "description": "When a buyer searches 'houses for sale Subiaco' or 'property management Fremantle', you want your name at the top — not just REA and Domain." }
+      ]
+    },
+    "solutions": {
+      "headline": "What We Build for Real Estate Agencies",
+      "items": [
+        { "title": "Suburb-Specific SEO Landing Pages", "description": "We create dedicated suburb pages targeting every area you service — each one optimised to rank on Google for buyers and sellers searching in that specific area.", "features": ["Individual suburb property pages", "Suburb market data integration", "Recent sales & rental stats", "CMA request forms per suburb"] },
+        { "title": "Automated Lead Routing", "description": "Every enquiry is automatically routed to the correct agent based on suburb, property type, or price range — no more shared inboxes or missed leads.", "features": ["Enquiry-to-agent routing rules", "Instant SMS & email notifications", "Lead tracking dashboard", "Follow-up reminder system"] },
+        { "title": "Listing Integration & Agent Profiles", "description": "Live property listing feed, individual agent profile pages, and a performance dashboard showing enquiries, page views, and suburb-level conversion data.", "features": ["Live listing feed integration", "Individual agent pages with direct contact", "Property enquiry tracking", "Performance dashboard for principals"] }
+      ]
+    },
+    "recommendedPackage": {
+      "name": "Web Business",
+      "price": "$3,999",
+      "priceNote": "Fixed price for boutique agencies",
+      "who": "Boutique agencies, independent agents, property managers",
+      "features": ["Up to 15 pages + unlimited suburb pages", "Listing integration", "Agent profile pages", "Automated lead routing", "Performance dashboard", "Suburb-specific SEO", "3 months priority support"],
+      "upgrade": { "name": "Web Enterprise", "price": "From $8,999", "who": "Multi-branch agencies or those needing a full property portal", "extra": "Custom property portal with user accounts, saved searches, price alerts, and advanced CRM integration" },
+      "cta": { "text": "Get My Free Quote", "href": "/contact" }
+    },
+    "outcomes": [
+      { "metric": "50%", "label": "Faster lead response with automated agent routing" },
+      { "metric": "12+", "label": "Suburb pages ranking on Google for targeted search terms" },
+      { "metric": "40%", "label": "More qualified enquiries vs templated agency sites" },
+      { "metric": "0", "label": "Monthly REA/Domain fees for leads you already own" }
+    ],
+    "testimonial": {
+      "quote": "Our boutique agency was completely dependent on REA for leads. Rudram built us suburb pages for 14 Perth areas, automated our lead routing, and gave us a dashboard we actually look at every morning. We now get direct enquiries every week that never touch REA.",
+      "name": "Sarah L.",
+      "role": "Principal",
+      "company": "Boutique Real Estate Agency, Perth WA"
+    },
+    "faq": [
+      { "question": "Can you integrate with our existing listing management software?", "answer": "Yes — we integrate with REI Cloud, Console Cloud, PropertyMe, and most Australian real estate CRM/listing systems. Your listings feed automatically into your website and stay in sync." },
+      { "question": "How do suburb SEO pages actually work?", "answer": "We create individual pages for each suburb you service — e.g. '/real-estate-subiaco', '/property-management-fremantle'. Each page targets suburb-specific search terms and ranks independently on Google, bringing in leads directly without a portal in between." },
+      { "question": "Can you build a full property portal with saved searches and user accounts?", "answer": "Yes — that's our Web Enterprise offering from $8,999. It includes user registration, saved property searches, price alert emails, and a full admin backend for managing listings and leads." },
+      { "question": "We already have a website. Can you improve it rather than rebuild?", "answer": "Absolutely. We'll audit your existing site for free and recommend the most cost-effective path — whether that's adding suburb pages, fixing SEO, integrating online booking, or a full rebuild." },
+      { "question": "How do we track which suburb pages are generating the most enquiries?", "answer": "Every Business and Enterprise package includes a performance dashboard showing suburb-level page views, enquiry sources, and agent response times — so you know exactly where to focus your marketing." }
+    ],
+    "cta": {
+      "headline": "Ready to Own Your Leads Instead of Renting Them?",
+      "subheadline": "Get a fixed-price quote in 24 hours. We'll show you exactly how many suburb pages you need and what each one should target.",
+      "primaryCta": { "text": "Get My Free Quote", "href": "/contact" },
+      "secondaryCta": { "text": "See Our Work", "href": "/portfolio" }
+    }
+  },
+
+  "web-professional-services": {
+    "meta": {
+      "title": "Website Design for Accountants, Lawyers & Professionals | Perth, Australia | Rudram",
+      "description": "Authority websites for accountants, lawyers, financial advisors & mortgage brokers in Perth and Australia. Client portals, compliance-friendly content, credibility design. From $3,999.",
+      "keywords": ["accountant website Perth", "law firm website design Australia", "financial advisor website Perth", "mortgage broker website Australia", "professional services web design Perth", "consulting firm website Australia"]
+    },
+    "breadcrumb": [
+      { "label": "Services", "href": "/services" },
+      { "label": "Web Development", "href": "/services/web-development" },
+      { "label": "Professional Services", "href": "/services/web-development/professional-services" }
+    ],
+    "hero": {
+      "badge": "Industry Specialist — Professional Services",
+      "headline": "Professional Websites That Win High-Value Clients",
+      "subheadline": "Your expertise is exceptional — but your website says otherwise. In professional services, your website is your first impression, your credibility signal, and your referral machine. We build websites that make high-value clients call you first.",
+      "stat1": { "value": "68%", "label": "Of B2B buyers research online before contacting a firm" },
+      "stat2": { "value": "3×", "label": "Higher conversion rate from authority-designed sites" },
+      "stat3": { "value": "100%", "label": "Compliance-aware content — for regulated professionals" }
+    },
+    "painPoints": {
+      "headline": "What Professional Services Firms Tell Us",
+      "items": [
+        { "icon": "AlertTriangle", "title": "Website Looks Amateur vs Your Big-Firm Competitors", "description": "When a high-value client Googles you and your website looks like it was built in 2015, they move on to the next result. First impressions cost you clients you never even speak to." },
+        { "icon": "DollarSign", "title": "Losing Premium Clients to Better-Presented Competitors", "description": "High-value clients don't shop on price alone — they buy confidence. A polished, authoritative website signals that you're the calibre of firm they're looking for." },
+        { "icon": "Lock", "title": "No Secure Client Portal", "description": "Emailing sensitive documents back and forth is a security risk and a poor client experience. A branded client portal keeps documents, communications, and deadlines in one secure place." },
+        { "icon": "FileCheck", "title": "Compliance Uncertainty in Your Content", "description": "Financial advisors, lawyers, and accountants all operate under strict advertising rules. Generic web developers don't know these — we do, and we write content accordingly." }
+      ]
+    },
+    "solutions": {
+      "headline": "What We Build for Professional Service Firms",
+      "items": [
+        { "title": "Authority-Positioned Website", "description": "A premium design that positions your firm as the trusted expert — not just another option. Case studies, credentials, industry awards, and thought leadership content that builds confidence before the first call.", "features": ["Premium dark or light authority design", "Team & partner profiles with credentials", "Case study showcase", "Industry award & certification display"] },
+        { "title": "Compliance-Aware Content", "description": "Content written to comply with ASIC, AFS licensing requirements, legal advertising rules, or accounting standards — depending on your profession. No disclaimers missed, no regulatory risk.", "features": ["Profession-specific compliance review", "Required disclaimers and disclosures", "Privacy Policy & Terms of Service", "GDPR/Privacy Act compliant contact forms"] },
+        { "title": "Lead Capture & Client Portal", "description": "Smart enquiry forms that qualify leads before they reach you, plus a branded client portal for secure document sharing, communication, and deadline tracking.", "features": ["Qualified lead capture forms", "Calendly / booking system integration", "Secure document portal", "Client onboarding workflows"] }
+      ]
+    },
+    "recommendedPackage": {
+      "name": "Web Business",
+      "price": "$3,999",
+      "priceNote": "Fixed price, no lock-in",
+      "who": "Accounting firms, law firms, financial advisors, mortgage brokers, consultants",
+      "features": ["Up to 15 authority-designed pages", "Compliance-reviewed content", "Team & partner profiles", "Lead qualification forms", "Calendly booking integration", "Google Business optimisation", "3 months priority support"],
+      "upgrade": { "name": "Web Enterprise", "price": "From $8,999", "who": "Firms needing a full client portal or multi-location presence", "extra": "Adds branded client portal, multi-office pages, advanced lead routing, and document management" },
+      "cta": { "text": "Get My Free Quote", "href": "/contact" }
+    },
+    "outcomes": [
+      { "metric": "3×", "label": "Higher conversion rate from authority-designed professional sites" },
+      { "metric": "68%", "label": "Of B2B buyers research a firm online before making contact" },
+      { "metric": "100%", "label": "Compliance-aware content for your regulated profession" },
+      { "metric": "24hr", "label": "Quote turnaround — no waiting weeks for a proposal" }
+    ],
+    "testimonial": {
+      "quote": "We were embarrassed to direct clients to our old website. Rudram rebuilt it completely — it now looks like a top-tier firm. We're getting enquiries from clients who found us via Google and were impressed enough to call without a referral. That never happened before.",
+      "name": "James T.",
+      "role": "Managing Partner",
+      "company": "Perth Accounting & Advisory Firm, WA"
+    },
+    "faq": [
+      { "question": "Do you understand the advertising rules for financial advisors and lawyers?", "answer": "Yes. We work within ASIC guidance for financial advice websites, state law society advertising rules for law firms, and the Tax Practitioners Board standards for accountants. Your content will be reviewed for compliance before launch." },
+      { "question": "Can you build a client portal where we share documents securely?", "answer": "Yes — our Web Enterprise package includes a branded client portal with secure document upload, task lists, and messaging. Clients log in with their own credentials and can see only their own information." },
+      { "question": "How do you help us get more enquiries from Google?", "answer": "We build service-specific pages (e.g. 'SMSF Accounting Perth', 'Property Conveyancing Fremantle') that target the exact terms your ideal clients are searching for. Combined with Google Business optimisation, this drives direct enquiries from people actively looking for your specific service." },
+      { "question": "Our firm has multiple partners. Can each have their own profile page?", "answer": "Yes — individual partner and team member profiles with photo, credentials, specialty areas, and direct contact/booking links are included in our Web Business package. This drives 40% higher conversion versus generic 'meet the team' pages." },
+      { "question": "Can you help us look as credible as the Big 4 firms — without the Big 4 budget?", "answer": "That's exactly what we do. Our Web Business package at $3,999 delivers the same visual authority and professional positioning as sites costing $15,000–$30,000 from large agency partners." }
+    ],
+    "cta": {
+      "headline": "Ready to Have a Website That Matches Your Expertise?",
+      "subheadline": "Fixed-price quote in 24 hours. We understand professional services, compliance, and what your clients expect before they call.",
+      "primaryCta": { "text": "Get My Free Quote", "href": "/contact" },
+      "secondaryCta": { "text": "See Our Work", "href": "/portfolio" }
+    }
+  },
+
+  "app-ios-android": {
+    "meta": {
+      "title": "iOS & Android App Development Australia | Cross-Platform Mobile Apps | Rudram",
+      "description": "Custom iOS & Android mobile apps for Australian businesses. One codebase, both platforms, from $14,999. React Native, fixed price, 100% code ownership. Perth-based team.",
+      "keywords": ["iOS Android app development Australia", "cross-platform app developer Perth", "React Native developer Australia", "mobile app company Perth", "iPhone app development Australia", "Android app developer WA", "mobile app development company Australia"]
+    },
+    "breadcrumb": [
+      { "label": "Services", "href": "/services" },
+      { "label": "App & Software Development", "href": "/services/app-development" },
+      { "label": "iOS & Android Apps", "href": "/services/app-development/ios-android" }
+    ],
+    "hero": {
+      "badge": "Sub-Service — iOS & Android Mobile Apps",
+      "headline": "iOS & Android Apps That Don't Cost a Fortune",
+      "subheadline": "Most Australian businesses are quoted $60,000–$150,000 for a mobile app — then wait 12 months to see it. We build cross-platform iOS and Android apps from $14,999, in 6–10 weeks, with full analytics built in.",
+      "stat1": { "value": "From $14,999", "label": "vs market average of $60,000–$150,000" },
+      "stat2": { "value": "6–10 weeks", "label": "From kick-off to App Store launch" },
+      "stat3": { "value": "iOS + Android", "label": "One build, both platforms — lower cost" }
+    },
+    "painPoints": {
+      "headline": "Why Australian Businesses Struggle to Get an App Built",
+      "items": [
+        { "icon": "DollarSign", "title": "Quoted $60K–$150K for Something That Should Cost Less", "description": "Large agencies and offshore firms inflate scope and timelines. Cross-platform technology means you don't need to pay for two separate apps — most businesses don't know this." },
+        { "icon": "Globe", "title": "Offshore Development Delivers Poor Results", "description": "The cheapest quote wins — then 8 months of miscommunication, missed features, and an app that gets rejected from the App Store. We're Perth-based with daily communication, no surprises." },
+        { "icon": "BarChart", "title": "No Analytics — Can't See How Customers Use the App", "description": "Most apps are built without any analytics. You launch, get downloads, and have no idea what features people actually use or where they drop off." },
+        { "icon": "AlertTriangle", "title": "App Store Submission Is a Minefield", "description": "Apple rejects apps for dozens of reasons — privacy policy issues, broken flows, guideline violations. We handle submission completely so you don't hit a wall at the last step." }
+      ]
+    },
+    "solutions": {
+      "headline": "How We Build Mobile Apps Differently",
+      "items": [
+        { "title": "Cross-Platform — One Build, Two Stores", "description": "We use React Native to build a single codebase that runs natively on both iOS and Android. You get both apps for the price most firms charge for one — without sacrificing user experience.", "features": ["React Native cross-platform development", "Native performance on iOS & Android", "Single codebase = lower ongoing maintenance", "Consistent UI across both platforms"] },
+        { "title": "Analytics Built In From Day One", "description": "Every app we build includes a usage analytics dashboard. From launch day you can see active users, most-used features, drop-off points, and conversion funnels.", "features": ["In-app analytics dashboard", "User behaviour tracking", "Feature usage reporting", "Crash & error monitoring"] },
+        { "title": "App Store Submission — Fully Managed", "description": "We handle the full submission process for Apple App Store and Google Play — screenshots, descriptions, compliance review, and responding to any review queries.", "features": ["Apple App Store submission", "Google Play submission", "App listing optimisation (ASO)", "Review response management"] }
+      ]
+    },
+    "recommendedPackage": {
+      "name": "App MVP",
+      "price": "From $14,999",
+      "priceNote": "Fixed scope, fixed price",
+      "who": "Businesses building their first app or validating a product concept",
+      "features": ["iOS & Android from one codebase", "Up to 8 core screens", "User authentication", "Push notifications", "Analytics dashboard", "App Store & Google Play submission", "6 months post-launch support"],
+      "upgrade": { "name": "Business App", "price": "From $24,999", "who": "Businesses needing more features, integrations, or a staff-facing app", "extra": "Adds CRM integration, complex workflows, admin portal, payment processing, and multi-user roles" },
+      "cta": { "text": "Get a Free Quote", "href": "/contact" }
+    },
+    "outcomes": [
+      { "metric": "40–60%", "label": "Less than typical Australian app development quotes" },
+      { "metric": "6–10 wks", "label": "From kick-off to live in both App Stores" },
+      { "metric": "100%", "label": "Code & IP ownership handed over on completion" },
+      { "metric": "6 months", "label": "Post-launch support included in every project" }
+    ],
+    "testimonial": {
+      "quote": "We'd been quoted $85,000 by two Sydney agencies for our field service app. Rudram delivered the same functionality for $22,000 in 9 weeks — and it's live on both iOS and Android. The built-in analytics dashboard was a bonus we didn't expect.",
+      "name": "Mark H.",
+      "role": "Operations Director",
+      "company": "WA Field Services Company, Perth"
+    },
+    "faq": [
+      { "question": "What's the difference between React Native and native app development?", "answer": "Native development means building two separate apps — one in Swift for iOS, one in Kotlin for Android. React Native builds one app that runs on both, looking and feeling native. For 95% of business apps, the user experience is identical — but the cost is 40–60% lower." },
+      { "question": "Does a React Native app look as good as a native app?", "answer": "Yes. React Native uses real native UI components — not a web wrapper. Apps built with React Native include Shopify, Meta, and Airbnb. Your customers won't be able to tell the difference." },
+      { "question": "How long does it take to build an app?", "answer": "An App MVP with up to 8 screens typically takes 6–10 weeks from kick-off to App Store submission. You'll see fortnightly demos of working software throughout — no black box builds." },
+      { "question": "What happens if Apple rejects the app?", "answer": "Rejection from Apple is common for first-time submitters — usually for privacy policy issues, missing guidelines, or broken flows. We manage the full submission process and handle any rejections at no extra cost during your 6-month support period." },
+      { "question": "Can we add features to the app after launch?", "answer": "Yes. After the 6-month support period, we offer affordable ongoing development plans. Because you own 100% of the code, you can also take it to any developer in the future — no lock-in." }
+    ],
+    "cta": {
+      "headline": "Ready to Build Your App Without Paying Big-Agency Prices?",
+      "subheadline": "Fixed-price quote within 48 hours. Fortnightly demos throughout the build. 100% code ownership on completion.",
+      "primaryCta": { "text": "Get My Free Quote", "href": "/contact" },
+      "secondaryCta": { "text": "See Our Work", "href": "/portfolio" }
+    }
+  },
+
+  "app-crm": {
+    "meta": {
+      "title": "Custom CRM Development Australia | Bespoke CRM Systems Perth | Rudram",
+      "description": "Custom CRM development for Australian businesses. Own your CRM — no monthly fees, built around your workflow, Xero/MYOB integrated. From $24,999. Perth-based team, fixed pricing.",
+      "keywords": ["custom CRM development Australia", "CRM system Perth", "bespoke CRM Australia", "CRM software Perth", "custom CRM Perth WA", "salesforce alternative Australia", "CRM development company Australia"]
+    },
+    "breadcrumb": [
+      { "label": "Services", "href": "/services" },
+      { "label": "App & Software Development", "href": "/services/app-development" },
+      { "label": "Custom CRM", "href": "/services/app-development/crm" }
+    ],
+    "hero": {
+      "badge": "Sub-Service — Custom CRM Development",
+      "headline": "Stop Paying Monthly Fees for a CRM That Doesn't Fit",
+      "subheadline": "Salesforce is overkill. HubSpot doesn't quite work. Monday.com is close but wrong. We build a CRM around your exact sales process, team structure, and reporting needs — and you own it forever. No monthly fees, no compromises.",
+      "stat1": { "value": "From $24,999", "label": "Own it forever — vs $500–$5,000/month in SaaS fees" },
+      "stat2": { "value": "100%", "label": "Built around your exact workflow — not theirs" },
+      "stat3": { "value": "Xero/MYOB", "label": "Integrated from day one" }
+    },
+    "painPoints": {
+      "headline": "Why Australian SMEs Outgrow Generic CRMs",
+      "items": [
+        { "icon": "DollarSign", "title": "Monthly SaaS Fees That Add Up to a Fortune", "description": "At $100–$500 per user per month, a team of 10 pays $12,000–$60,000 per year — forever — for a tool that was built for everyone, not for your business." },
+        { "icon": "Puzzle", "title": "The CRM Doesn't Match Your Sales Process", "description": "You've bent your workflow to fit the CRM instead of the other way around. Custom stages, custom fields, custom approval flows — generic CRMs never quite get there." },
+        { "icon": "Database", "title": "Data Scattered Across Multiple Systems", "description": "Your CRM doesn't talk to your accounting software, your job management system, or your quoting tool. Staff manually re-enter data across systems — wasting hours every week." },
+        { "icon": "Users", "title": "Your Team Doesn't Actually Use It", "description": "If the CRM is clunky to use, staff find workarounds — spreadsheets, WhatsApp groups, sticky notes. A CRM built around your team's actual day gets used." }
+      ]
+    },
+    "solutions": {
+      "headline": "What a Custom Rudram CRM Includes",
+      "items": [
+        { "title": "Built Around Your Workflow", "description": "We map your exact sales pipeline, approval flows, and reporting needs before writing a line of code. The result is a CRM your team actually uses because it matches how they already work.", "features": ["Custom pipeline stages & deal flows", "Industry-specific data fields", "Custom approval & escalation workflows", "Role-based permissions (staff vs managers vs owners)"] },
+        { "title": "Accounting & Tool Integration", "description": "Your CRM connects to Xero, MYOB, or your accounting system — so quotes become invoices, payments update automatically, and your finance team works from one source of truth.", "features": ["Xero & MYOB two-way sync", "Automated quote-to-invoice generation", "Payment status tracking", "Integration with your existing tools via API"] },
+        { "title": "Real-Time Reporting Dashboard", "description": "A live dashboard showing pipeline value, conversion rates, team performance, and revenue forecasting — so managers have the answers before they're asked.", "features": ["Live pipeline & revenue dashboard", "Team performance by rep / region", "Conversion rate tracking", "Automated weekly summary reports"] }
+      ]
+    },
+    "recommendedPackage": {
+      "name": "Business Software & CRM",
+      "price": "From $24,999",
+      "priceNote": "Fixed scope, fixed price — you own it forever",
+      "who": "SMEs with 5–200 staff who've outgrown generic CRMs",
+      "features": ["Custom CRM built to your workflow", "Xero / MYOB integration", "Role-based access (staff, manager, admin)", "Automated workflows & notifications", "Real-time reporting dashboard", "Staff training & documentation", "6 months post-launch support"],
+      "upgrade": { "name": "Enterprise IT Solution", "price": "Custom Quote", "who": "Larger organisations or those needing ERP-level integration", "extra": "Full enterprise architecture, legacy system migration, multi-entity support, and 12-month SLA" },
+      "cta": { "text": "Get a Free Quote", "href": "/contact" }
+    },
+    "outcomes": [
+      { "metric": "$0", "label": "Monthly licensing fees — you own the CRM outright" },
+      { "metric": "15 hrs", "label": "Average admin time saved per week across the team" },
+      { "metric": "22%", "label": "Faster sales cycle with automated follow-up workflows" },
+      { "metric": "100%", "label": "Data in one place — no more cross-system re-entry" }
+    ],
+    "testimonial": {
+      "quote": "We were paying $3,200 per month for Salesforce licences and still using spreadsheets for half our workflow. Rudram built us a custom CRM for $28,000 — it paid for itself in under a year and our team actually uses it. The Xero integration alone saves 6 hours a week.",
+      "name": "Rachel T.",
+      "role": "Head of Operations",
+      "company": "Perth Professional Services Firm, WA"
+    },
+    "faq": [
+      { "question": "How much does a custom CRM cost compared to Salesforce or HubSpot?", "answer": "Our custom CRM starts from $24,999 — a one-time cost you own forever. Compare that to Salesforce at $200–$500 per user per month. A team of 10 on Salesforce pays $24,000–$60,000 per year indefinitely. The break-even on a custom CRM is typically 6–12 months." },
+      { "question": "How long does it take to build a custom CRM?", "answer": "A standard CRM build takes 8–16 weeks from scoping to launch. You'll receive fortnightly demos of working software throughout — so you're not waiting 4 months to see anything. We won't launch until you're satisfied." },
+      { "question": "Can you migrate our existing data from Salesforce / HubSpot / spreadsheets?", "answer": "Yes. Data migration is included in our CRM projects. We clean, map, and import your existing contacts, deals, and history so you don't start from scratch." },
+      { "question": "Can the CRM work on mobile for our field team?", "answer": "Yes. Every CRM we build is fully responsive and works on any device. For field teams that need offline capability or native mobile features, we can add a React Native mobile app layer." },
+      { "question": "What if our needs change after the CRM is launched?", "answer": "Because you own 100% of the code, you can request changes at any time. After your 6-month support period, we offer affordable ongoing development retainers — or you can take the code to any developer." }
+    ],
+    "cta": {
+      "headline": "Ready to Own Your CRM Instead of Renting It?",
+      "subheadline": "Tell us how your team works. We'll show you exactly what your CRM should look like — and quote it in 48 hours.",
+      "primaryCta": { "text": "Get a Free Quote", "href": "/contact" },
+      "secondaryCta": { "text": "See Our Work", "href": "/portfolio" }
+    }
+  },
+
+  "app-custom-software": {
+    "meta": {
+      "title": "Custom Business Software Development Australia | Bespoke IT Solutions Perth | Rudram",
+      "description": "Custom business software & IT solutions for Australian companies. Replace 5 tools with 1. Job management, inventory, staff portals — built to your exact workflow. From $24,999. Perth-based.",
+      "keywords": ["custom software development Australia", "bespoke business software Perth", "custom IT solutions Australia", "business management software Perth", "job management software Perth", "inventory management software Australia", "enterprise software development Perth"]
+    },
+    "breadcrumb": [
+      { "label": "Services", "href": "/services" },
+      { "label": "App & Software Development", "href": "/services/app-development" },
+      { "label": "Custom Software", "href": "/services/app-development/custom-software" }
+    ],
+    "hero": {
+      "badge": "Sub-Service — Custom Business Software",
+      "headline": "Replace 5 Tools With 1 That Actually Fits Your Business",
+      "subheadline": "Job management in one system. Scheduling in another. Inventory in Excel. Invoicing in Xero. Reporting in... nowhere. We build one custom software system that connects everything — owned by you, built around how you actually work.",
+      "stat1": { "value": "3–5 tools", "label": "Typically replaced by one custom system" },
+      "stat2": { "value": "15+ hrs", "label": "Average admin time saved per week" },
+      "stat3": { "value": "100%", "label": "Yours — no monthly SaaS fees ever" }
+    },
+    "painPoints": {
+      "headline": "The Symptoms of a Business That Needs Custom Software",
+      "items": [
+        { "icon": "Layers", "title": "5 Different Tools That Don't Talk to Each Other", "description": "Staff re-enter the same data in multiple systems. Information falls through the cracks between tools. You're paying monthly fees for all of them and still using Excel for the gaps." },
+        { "icon": "Clock", "title": "Admin Is Eating Into Profit", "description": "Job scheduling takes 2 hours a day. Generating weekly reports is a Friday afternoon exercise. Month-end is a nightmare. These hours are recoverable — with the right software." },
+        { "icon": "TrendingDown", "title": "Off-the-Shelf Software Misses Key Workflows", "description": "ServiceM8 is close but not quite right. Tradify covers most of it but misses one critical piece. You've tried 4 tools and none of them fit the way your business actually operates." },
+        { "icon": "DollarSign", "title": "Ongoing SaaS Fees for Software You Don't Fully Use", "description": "You're paying $500–$3,000 a month in SaaS subscriptions for a combined stack that still leaves gaps. Custom software costs more upfront — and far less over 3 years." }
+      ]
+    },
+    "solutions": {
+      "headline": "What We Build — Custom Business Software",
+      "items": [
+        { "title": "Job & Project Management Systems", "description": "From quoting to invoicing, scheduling to completion — a single system that tracks every job, every staff member, and every dollar with no data re-entry between steps.", "features": ["Quote generation & approval flows", "Job scheduling & dispatch", "Real-time job status tracking", "Photo upload from field (mobile)", "Automated invoice generation", "Xero / MYOB sync"] },
+        { "title": "Staff & Resource Management", "description": "Staff scheduling, leave management, timesheets, contractor management, and compliance tracking — all in one system accessible from any device on any site.", "features": ["Drag-and-drop staff scheduling", "Digital timesheets & leave management", "Contractor onboarding & compliance", "Automated payroll export"] },
+        { "title": "Inventory & Asset Management", "description": "Track stock levels, reorder points, asset locations, and maintenance schedules in real time — connected to your jobs and purchasing workflow so nothing falls through the cracks.", "features": ["Real-time inventory levels", "Automated reorder alerts", "Asset location & maintenance tracking", "Purchase order management", "Supplier integration"] }
+      ]
+    },
+    "recommendedPackage": {
+      "name": "Business Software",
+      "price": "From $24,999",
+      "priceNote": "Fixed scope, fixed price — yours forever",
+      "who": "SMEs and growing businesses with 10–200 staff needing a core operational system",
+      "features": ["Custom-built to your workflow", "Role-based staff access", "Mobile-accessible (any device)", "Xero/MYOB integration", "Real-time dashboards", "Staff training & documentation", "6 months post-launch support"],
+      "upgrade": { "name": "Enterprise IT Solution", "price": "Custom Quote", "who": "Larger organisations needing multi-site or full ERP replacement", "extra": "Full enterprise architecture, legacy system migration, ERP integration, and 12-month SLA" },
+      "cta": { "text": "Get a Free Quote", "href": "/contact" }
+    },
+    "outcomes": [
+      { "metric": "15+ hrs", "label": "Average admin time saved per week per business" },
+      { "metric": "3–5 tools", "label": "Typically replaced by one custom system" },
+      { "metric": "$0", "label": "Monthly SaaS fees after handover — you own it outright" },
+      { "metric": "6 months", "label": "Typical break-even vs combined SaaS tool costs" }
+    ],
+    "testimonial": {
+      "quote": "We were running 6 different software tools and still using spreadsheets to bridge the gaps. Rudram built us a single job management, scheduling, and invoicing system. We saved 20 hours of admin per week from day one. It paid for itself in 4 months.",
+      "name": "Steve K.",
+      "role": "Director",
+      "company": "Perth Trades & Services Company, WA"
+    },
+    "faq": [
+      { "question": "How do you scope a custom software project?", "answer": "We start with a 2-hour discovery session — mapping your current tools, workflows, pain points, and what the ideal system looks like. From that, we produce a detailed project spec and fixed quote within 48 hours. No vague estimates." },
+      { "question": "How long does custom software take to build?", "answer": "Most business software projects take 8–16 weeks. You receive fortnightly demos of working software throughout — you're never waiting months to see progress. We won't launch until you're fully satisfied with every workflow." },
+      { "question": "Can you integrate with our existing accounting software?", "answer": "Yes — Xero and MYOB integration is standard in our business software projects. If you use other platforms (Salesforce, Shopify, industry-specific tools), we'll integrate via API." },
+      { "question": "What about training our staff on the new system?", "answer": "Every project includes formal staff training sessions and full documentation (user guides, admin guides, video walkthroughs). Adoption is as important as the build itself — we don't just hand over software and walk away." },
+      { "question": "Can the software work on mobile for our field team?", "answer": "Yes. Every system we build is fully responsive and works on phones and tablets from any browser. For offline capability in remote areas (mining sites, rural locations), we build native mobile app companions." }
+    ],
+    "cta": {
+      "headline": "Ready to Replace Your Tool Stack With One System That Actually Fits?",
+      "subheadline": "Tell us your biggest admin bottleneck. We'll show you how custom software solves it — and quote it within 48 hours.",
+      "primaryCta": { "text": "Get a Free Quote", "href": "/contact" },
+      "secondaryCta": { "text": "See Our Work", "href": "/portfolio" }
+    }
+  }
+}

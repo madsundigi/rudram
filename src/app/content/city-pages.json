@@ -1,0 +1,485 @@
+{
+  "web": {
+    "perth": {
+      "cityName": "Perth",
+      "state": "WA",
+      "slug": "perth",
+      "meta": {
+        "title": "Web Design & Development Perth | Local Perth Web Developers | Rudram",
+        "description": "Perth's most affordable web development company. Local team, on-site visits, fixed prices from $1,499. Websites for tradies, healthcare, real estate & professional services across all Perth suburbs."
+      },
+      "hero": {
+        "headline": "Web Development Perth — Built by a Local Team",
+        "subheadline": "We're based in Perth's CBD. Same timezone, on-site visits across the metro, 4-hour response guaranteed. Fixed-price websites from $1,499 — for Perth businesses that want results, not invoices.",
+        "localBadge": "🇦🇺 Perth, Western Australia — Our Home Base"
+      },
+      "localPresence": {
+        "headline": "Perth-Based. Perth-Focused.",
+        "description": "Unlike agencies outsourcing to Sydney or offshore, our development team works from Level 28, 140 St George's Terrace, Perth CBD. We know the WA market, the Perth suburbs, and the industries that drive WA's economy.",
+        "points": [
+          "Same-day on-site visits available across Perth metro",
+          "On-call response within 4 business hours — Perth time (AWST)",
+          "WA business knowledge — trades, mining, real estate, healthcare",
+          "Perth CBD address — meet us in person before you commit"
+        ]
+      },
+      "industries": {
+        "headline": "Perth Industries We Specialise In",
+        "items": [
+          { "name": "Trades & Construction", "description": "Perth's construction boom means tradies need websites that rank on Google. We build mobile-first sites targeting your Perth suburb.", "href": "/services/web-development/trades" },
+          { "name": "Mining & Resources", "description": "WA's mining sector needs enterprise websites and portals. We build secure, data-driven sites for mining services, contractors, and resources firms.", "href": "/services/web-development" },
+          { "name": "Real Estate", "description": "Perth's property market is moving fast. We build real estate websites with suburb landing pages targeting Perth's most competitive postcodes.", "href": "/services/web-development/real-estate" },
+          { "name": "Healthcare & Allied Health", "description": "New suburbs like Ellenbrook, Baldivis, and Alkimos are growing fast. We help Perth clinics attract new patients from expanding catchment areas.", "href": "/services/web-development/healthcare" }
+        ]
+      },
+      "suburbs": {
+        "headline": "Serving All Perth Suburbs",
+        "description": "We build websites targeting customers across the entire Perth metro — from Joondalup in the north to Rockingham in the south, and everywhere in between.",
+        "list": ["Perth CBD", "Subiaco", "Fremantle", "Joondalup", "Wanneroo", "Mandurah", "Rockingham", "Cockburn", "Armadale", "Midland", "Morley", "Stirling", "Victoria Park", "Ellenbrook", "Baldivis", "Alkimos", "Canning Vale", "Kelmscott"]
+      },
+      "phoneNumber": "+61 892884503",
+      "address": "Level 28/140 St George's Terrace, Perth WA 6000",
+      "testimonial": {
+        "quote": "Being able to meet the Rudram team in the Perth CBD made a huge difference. They understood our market, they knew our suburbs, and they delivered our tradie website in under 2 weeks. We're now ranking on page 1 for our trade in 3 Perth suburbs.",
+        "name": "Craig B.",
+        "role": "Owner",
+        "company": "Perth Electrical Services, WA"
+      },
+      "cta": { "headline": "Ready to Talk? We're Right Here in Perth.", "subheadline": "Call us, email us, or come into the CBD. Fixed-price quote within 24 hours." }
+    },
+
+    "sydney": {
+      "cityName": "Sydney",
+      "state": "NSW",
+      "slug": "sydney",
+      "meta": {
+        "title": "Web Design & Development Sydney | Australian-Built Websites | Rudram",
+        "description": "Custom web development for Sydney businesses. Fixed prices from $1,499. SEO-optimised, mobile-first websites for Sydney SMEs, startups, professional services & healthcare. Australian-owned."
+      },
+      "hero": {
+        "headline": "Web Development Sydney — Australian-Built, Not Outsourced",
+        "subheadline": "Sydney has no shortage of web agencies — most outsource to offshore developers or charge big-agency fees for template work. We deliver Australian-built websites at prices Sydney SMEs can actually afford. Fixed pricing. No surprises.",
+        "localBadge": "🇦🇺 Serving Sydney, NSW — Regular On-Site Visits"
+      },
+      "localPresence": {
+        "headline": "Sydney Clients, Australian Standards",
+        "description": "We work remotely with Sydney clients with regular on-site visits to CBD, North Shore, Parramatta, and Eastern Suburbs. Every project is built by our Australian team — not outsourced offshore.",
+        "points": [
+          "Regular on-site visits to Sydney CBD & surrounds",
+          "AEST-aligned response times — no timezone lag",
+          "Deep understanding of Sydney's competitive professional services market",
+          "Australian-owned: ABN registered, local team, local accountability"
+        ]
+      },
+      "industries": {
+        "headline": "Sydney Industries We Specialise In",
+        "items": [
+          { "name": "Professional Services", "description": "Sydney's CBD is packed with accountants, law firms, and financial advisors. We build authority websites that help boutique firms compete with the Big 4.", "href": "/services/web-development/professional-services" },
+          { "name": "Tech Startups", "description": "From Surry Hills to Pyrmont, Sydney startups need websites that convert investors and early customers. We build fast, SEO-ready sites that grow with you.", "href": "/services/web-development" },
+          { "name": "Healthcare", "description": "Sydney's suburbs are competitive for allied health. We build AHPRA-compliant sites with suburb SEO targeting Parramatta, Hills District, Inner West and beyond.", "href": "/services/web-development/healthcare" },
+          { "name": "Retail & E-Commerce", "description": "Sydney retailers need websites that work as hard as their physical stores. Custom e-commerce with Afterpay, inventory management, and analytics built in.", "href": "/services/web-development" }
+        ]
+      },
+      "suburbs": {
+        "headline": "Targeting Sydney's Key Areas",
+        "description": "We build suburb-specific SEO pages for Sydney businesses targeting customers across the city's diverse geographic spread.",
+        "list": ["Sydney CBD", "North Sydney", "Parramatta", "Chatswood", "Bondi", "Newtown", "Surry Hills", "Pyrmont", "Macquarie Park", "Hills District", "Inner West", "Eastern Suburbs", "Northern Beaches", "St George", "South West Sydney"]
+      },
+      "phoneNumber": "+61 892884503",
+      "address": "Sydney clients served remotely + regular on-site visits",
+      "testimonial": {
+        "quote": "We'd been quoted $12,000 by a Sydney agency for a basic business website. Rudram delivered something better for $3,999 — ranking on Google within 6 weeks, with a lead capture system that actually works. Couldn't be happier.",
+        "name": "Priya M.",
+        "role": "Director",
+        "company": "Sydney Financial Advisory Firm, NSW"
+      },
+      "cta": { "headline": "Sydney Businesses: Get a Website That Actually Performs.", "subheadline": "Fixed-price quote within 24 hours. Australian-built, not outsourced." }
+    },
+
+    "melbourne": {
+      "cityName": "Melbourne",
+      "state": "VIC",
+      "slug": "melbourne",
+      "meta": {
+        "title": "Web Design & Development Melbourne | Australian-Built Websites | Rudram",
+        "description": "Custom web development for Melbourne businesses. Fixed prices from $1,499. SEO-optimised websites for Melbourne hospitality, retail, healthcare & professional services. Australian-owned."
+      },
+      "hero": {
+        "headline": "Web Development Melbourne — Quality Without the Agency Markup",
+        "subheadline": "Melbourne's web agency market is expensive and template-heavy. We build custom, SEO-optimised websites for Melbourne businesses at prices that don't require a board sign-off. Fixed pricing from $1,499.",
+        "localBadge": "🇦🇺 Serving Melbourne, VIC — Regular On-Site Visits"
+      },
+      "localPresence": {
+        "headline": "Melbourne Clients, Australian Standards",
+        "description": "We work remotely with Melbourne clients with regular on-site visits across CBD, Southbank, Fitzroy, Richmond, and Melbourne's inner and outer suburbs.",
+        "points": [
+          "Regular on-site visits to Melbourne CBD & inner suburbs",
+          "AEST-aligned response — no timezone delay",
+          "Understanding of Melbourne's competitive retail and hospitality market",
+          "Australian-built — no offshore outsourcing, ever"
+        ]
+      },
+      "industries": {
+        "headline": "Melbourne Industries We Specialise In",
+        "items": [
+          { "name": "Hospitality & F&B", "description": "Melbourne's café and restaurant scene is the most competitive in Australia. We build online ordering, table booking, and loyalty systems that keep regulars coming back.", "href": "/services/web-development" },
+          { "name": "Retail", "description": "Melbourne retailers need e-commerce that competes with national chains. Custom Shopify builds, inventory management, and abandoned cart recovery — built to convert.", "href": "/services/web-development" },
+          { "name": "Healthcare & Allied Health", "description": "Melbourne's growing suburbs need allied health clinics that rank on Google. AHPRA-compliant sites targeting Werribee, Craigieburn, Pakenham and beyond.", "href": "/services/web-development/healthcare" },
+          { "name": "Professional Services", "description": "Melbourne's CBD and Southbank host thousands of professional service firms. We build authority websites that win corporate clients.", "href": "/services/web-development/professional-services" }
+        ]
+      },
+      "suburbs": {
+        "headline": "Covering Greater Melbourne",
+        "description": "We build suburb-targeted websites across Metropolitan Melbourne and regional Victoria.",
+        "list": ["Melbourne CBD", "Southbank", "Fitzroy", "Richmond", "St Kilda", "Prahran", "South Yarra", "Carlton", "Box Hill", "Dandenong", "Frankston", "Werribee", "Craigieburn", "Pakenham", "Ringwood", "Doncaster"]
+      },
+      "phoneNumber": "+61 892884503",
+      "address": "Melbourne clients served remotely + regular on-site visits",
+      "testimonial": {
+        "quote": "Every Melbourne agency we spoke to quoted us $10,000+ and wanted 3 months. Rudram delivered our hospitality website in 3 weeks for $3,999 — with online ordering built in. Best decision we made for the business.",
+        "name": "Tommy N.",
+        "role": "Owner",
+        "company": "Melbourne Café & Bar, VIC"
+      },
+      "cta": { "headline": "Melbourne Businesses Deserve Better Than Template Websites.", "subheadline": "Fixed-price quote within 24 hours. Custom-built, SEO-optimised, yours forever." }
+    },
+
+    "brisbane": {
+      "cityName": "Brisbane",
+      "state": "QLD",
+      "slug": "brisbane",
+      "meta": {
+        "title": "Web Design & Development Brisbane | Australian-Built Websites | Rudram",
+        "description": "Custom web development for Brisbane businesses. Fixed prices from $1,499. SEO websites for Brisbane trades, healthcare & construction. Australian-owned, mobile-first, affordable."
+      },
+      "hero": {
+        "headline": "Web Development Brisbane — Fixed Prices, Real Results",
+        "subheadline": "Brisbane is growing fast — and so is the competition for Google rankings. We build custom, SEO-first websites for Brisbane businesses that want to be found online and convert visitors into customers. Fixed pricing from $1,499.",
+        "localBadge": "🇦🇺 Serving Brisbane, QLD — On-Site Visits Available"
+      },
+      "localPresence": {
+        "headline": "Serving Brisbane & South East Queensland",
+        "description": "We work remotely with Brisbane clients with quarterly on-site visits to CBD, Fortitude Valley, Southbank, and surrounding areas including Gold Coast and Sunshine Coast.",
+        "points": [
+          "Serving Brisbane CBD and South East Queensland",
+          "AEST-aligned — same timezone as Brisbane",
+          "Strong focus on Brisbane's booming construction and healthcare sectors",
+          "100% Australian team — same quality standards nationwide"
+        ]
+      },
+      "industries": {
+        "headline": "Brisbane Industries We Specialise In",
+        "items": [
+          { "name": "Trades & Construction", "description": "Brisbane's infrastructure boom is creating huge demand for trade services. We build websites for Brisbane tradies that rank in the right suburbs and convert searchers into booked jobs.", "href": "/services/web-development/trades" },
+          { "name": "Healthcare", "description": "Brisbane's outer suburbs are growing rapidly. Allied health clinics, GPs, and specialists need suburb-specific SEO to attract new patients from Logan, Ipswich, and the Redlands.", "href": "/services/web-development/healthcare" },
+          { "name": "Education & RTOs", "description": "Brisbane has a thriving education sector. We build enrolment-focused websites for private schools, tutoring businesses, and RTOs.", "href": "/services/web-development" },
+          { "name": "Tourism & Hospitality", "description": "Brisbane's growing tourism profile means hospitality businesses need strong websites with booking integration and reviews optimisation.", "href": "/services/web-development" }
+        ]
+      },
+      "suburbs": {
+        "headline": "Covering Greater Brisbane & South East QLD",
+        "description": "We target customers across the Greater Brisbane area and South East Queensland's rapidly growing suburbs.",
+        "list": ["Brisbane CBD", "Fortitude Valley", "Southbank", "New Farm", "West End", "Chermside", "Carindale", "Logan", "Ipswich", "Gold Coast", "Sunshine Coast", "Redlands", "Moreton Bay", "Springfield Lakes"]
+      },
+      "phoneNumber": "+61 892884503",
+      "address": "Brisbane clients served remotely + quarterly on-site visits",
+      "testimonial": {
+        "quote": "Rudram ranked our construction business on the first page of Google for 'builder Brisbane northside' within 8 weeks of launch. We got 5 new project enquiries in the first month alone. The $3,999 website paid for itself immediately.",
+        "name": "Mike D.",
+        "role": "Director",
+        "company": "Brisbane Construction Company, QLD"
+      },
+      "cta": { "headline": "Brisbane's Growing Fast — Is Your Website Keeping Up?", "subheadline": "Fixed-price quote within 24 hours. SEO-first, mobile-ready, Australian-built." }
+    },
+
+    "adelaide": {
+      "cityName": "Adelaide",
+      "state": "SA",
+      "slug": "adelaide",
+      "meta": {
+        "title": "Web Design & Development Adelaide | Australian-Built Websites | Rudram",
+        "description": "Custom web development for Adelaide businesses. Fixed prices from $1,499. Websites for Adelaide healthcare, manufacturing, professional services & education. Australian-owned."
+      },
+      "hero": {
+        "headline": "Web Development Adelaide — Honest Prices, No Surprises",
+        "subheadline": "Adelaide businesses deserve the same quality websites as Sydney and Melbourne — without the big-city price tags. We deliver Australian-built, SEO-optimised websites for Adelaide businesses with fixed pricing from $1,499.",
+        "localBadge": "🇦🇺 Serving Adelaide, SA — On-Site Visits Available"
+      },
+      "localPresence": {
+        "headline": "Committed to Adelaide Businesses",
+        "description": "We work remotely with Adelaide clients with on-site visits available across Adelaide CBD, Norwood, Glenelg, and greater metropolitan Adelaide.",
+        "points": [
+          "On-site visits available across Adelaide metro",
+          "ACST-aware scheduling — no timezone confusion",
+          "Experience with Adelaide's manufacturing, health, and defence sectors",
+          "Same fixed-price guarantees as all Rudram projects nationally"
+        ]
+      },
+      "industries": {
+        "headline": "Adelaide Industries We Specialise In",
+        "items": [
+          { "name": "Healthcare & Allied Health", "description": "Adelaide's growing outer suburbs need healthcare websites that attract new patients. AHPRA-compliant, suburb-targeted, with online booking integration.", "href": "/services/web-development/healthcare" },
+          { "name": "Manufacturing & Industrial", "description": "Adelaide's manufacturing sector needs professional websites that communicate capability and win B2B contracts. We build authority sites for industrial and manufacturing businesses.", "href": "/services/web-development" },
+          { "name": "Professional Services", "description": "Adelaide's CBD professional services market is competitive. We build authority websites for accountants, lawyers, and financial advisors at boutique-friendly prices.", "href": "/services/web-development/professional-services" },
+          { "name": "Education & Private Schools", "description": "Adelaide's private education sector needs enrolment-focused websites with strong local SEO. We build websites that attract families from the right catchment areas.", "href": "/services/web-development" }
+        ]
+      },
+      "suburbs": {
+        "headline": "Serving Greater Adelaide",
+        "description": "We build suburb-targeted SEO pages for businesses across Metropolitan Adelaide and regional South Australia.",
+        "list": ["Adelaide CBD", "Norwood", "Glenelg", "Prospect", "Unley", "Tea Tree Gully", "Elizabeth", "Morphett Vale", "Hallett Cove", "Salisbury", "Para Hills", "Mawson Lakes", "Golden Grove", "Mount Barker"]
+      },
+      "phoneNumber": "+61 892884503",
+      "address": "Adelaide clients served remotely + on-site visits available",
+      "testimonial": {
+        "quote": "Adelaide agencies wanted $8,000–$15,000 for what Rudram delivered for $3,999. Our healthcare clinic website ranks on the first page for 3 Adelaide suburbs and we've seen a 30% increase in new patient bookings. Exceptional value.",
+        "name": "Dr. Lena K.",
+        "role": "Principal",
+        "company": "Adelaide Allied Health Practice, SA"
+      },
+      "cta": { "headline": "Adelaide Businesses: Get a Website That Works as Hard as You Do.", "subheadline": "Fixed-price quote within 24 hours. Australian-built, no surprises." }
+    }
+  },
+
+  "app": {
+    "perth": {
+      "cityName": "Perth",
+      "state": "WA",
+      "slug": "perth",
+      "meta": {
+        "title": "App Development & Custom Software Perth | Mobile Apps Perth | Rudram",
+        "description": "Custom iOS & Android apps and business software for Perth businesses. From $14,999. Mining, trades, healthcare & real estate specialists. Perth-based team, fixed pricing, 100% IP ownership."
+      },
+      "hero": {
+        "headline": "App & Software Development Perth — Local Team, Fixed Prices",
+        "subheadline": "Perth's mining boom, construction surge, and growing professional sector need custom software — not expensive off-the-shelf tools from interstate. We build it locally, hand over 100% of the code, and support it for 6 months.",
+        "localBadge": "🇦🇺 Perth, Western Australia — Our Home Base"
+      },
+      "localPresence": {
+        "headline": "Perth's Local App Development Team",
+        "description": "Based in Perth CBD, we're the only full-service data + web + app development company in WA. On-site visits available across the Perth metro — from Joondalup to Rockingham.",
+        "points": [
+          "On-site project kick-offs across Perth metro",
+          "WA market expertise — mining, trades, real estate, healthcare",
+          "Same-day response available for Perth clients",
+          "AWST-based team — no timezone lag, no offshore confusion"
+        ]
+      },
+      "industries": {
+        "headline": "Perth Industries We Build Apps & Software For",
+        "items": [
+          { "name": "Mining & Resources", "description": "Custom field apps, equipment tracking, safety reporting, and contractor management software for WA's mining and resources sector. Built to work in remote locations.", "href": "/services/app-development" },
+          { "name": "Trades & Construction", "description": "Job management apps that replace pen, paper, and spreadsheets. Quote, schedule, dispatch, invoice, and sync to Xero — all from one custom-built system.", "href": "/services/app-development/custom-software" },
+          { "name": "Real Estate", "description": "Custom CRMs, property inspection apps, and tenant portals built for WA's property market and Australian tenancy law.", "href": "/services/app-development/crm" },
+          { "name": "Healthcare", "description": "Patient management apps, telehealth platforms, and clinical dashboards built to Australian privacy standards for Perth's growing healthcare sector.", "href": "/services/app-development" }
+        ]
+      },
+      "suburbs": {
+        "headline": "Serving Perth & Regional WA",
+        "description": "On-site visits available across the Perth metro and regional WA by arrangement.",
+        "list": ["Perth CBD", "Subiaco", "Fremantle", "Joondalup", "Rockingham", "Midland", "Armadale", "Mandurah", "Kalgoorlie", "Karratha", "Port Hedland", "Bunbury"]
+      },
+      "phoneNumber": "+61 892884503",
+      "address": "Level 28/140 St George's Terrace, Perth WA 6000",
+      "testimonial": {
+        "quote": "Having a Perth-based team meant we could meet on-site at our facility. Rudram understood our operations in a way no Sydney or offshore developer ever could. The job management system they built saved us 18 hours of admin per week from day one.",
+        "name": "Phil K.",
+        "role": "Operations Manager",
+        "company": "Perth Construction Services, WA"
+      },
+      "cta": { "headline": "Perth Businesses: Let's Build Something That Fits How You Work.", "subheadline": "Fixed-price quote within 48 hours. On-site discovery available across Perth." }
+    },
+
+    "sydney": {
+      "cityName": "Sydney",
+      "state": "NSW",
+      "slug": "sydney",
+      "meta": {
+        "title": "App Development & Custom Software Sydney | Mobile Apps Sydney | Rudram",
+        "description": "Custom iOS & Android apps and CRM development for Sydney businesses. From $14,999. Fixed pricing, 100% code ownership, Australian-built. Serving Sydney CBD, Parramatta & surrounds."
+      },
+      "hero": {
+        "headline": "App & Software Development Sydney — 40–60% Less Than Sydney Agencies",
+        "subheadline": "Sydney app agencies charge $60,000–$200,000 for custom software. We deliver the same quality — Australian-built, fixed-price, with 6 months support — for significantly less. No offshore shortcuts.",
+        "localBadge": "🇦🇺 Serving Sydney, NSW — Regular On-Site Visits"
+      },
+      "localPresence": {
+        "headline": "Serving Sydney's Tech & Business Community",
+        "description": "We visit Sydney regularly for project kick-offs, design reviews, and launch sessions. Remote collaboration throughout — with face-to-face at the moments that matter.",
+        "points": [
+          "Regular on-site visits to Sydney CBD, North Shore & Parramatta",
+          "AEST-aligned team — same timezone as Sydney",
+          "Strong focus on Sydney's fintech, professional services & startup sectors",
+          "Australian-built — never outsourced offshore"
+        ]
+      },
+      "industries": {
+        "headline": "Sydney Industries We Build Software For",
+        "items": [
+          { "name": "Fintech & Professional Services", "description": "Custom client portals, compliance tools, and financial reporting systems for Sydney's CBD professional services firms and growing fintech startups.", "href": "/services/app-development/custom-software" },
+          { "name": "Startups & Product Companies", "description": "React Native MVPs for Sydney startups that need to launch fast, validate their product, and scale without rebuilding from scratch.", "href": "/services/app-development/ios-android" },
+          { "name": "Healthcare & Aged Care", "description": "Patient management apps, clinical dashboards, and telehealth solutions for Sydney's large and growing healthcare sector.", "href": "/services/app-development" },
+          { "name": "Retail & E-Commerce", "description": "Custom inventory management, loyalty apps, and omnichannel retail software for Sydney retailers competing with national and international chains.", "href": "/services/app-development/custom-software" }
+        ]
+      },
+      "suburbs": {
+        "headline": "Covering Sydney & NSW",
+        "description": "We work with clients across Greater Sydney and regularly visit key business districts.",
+        "list": ["Sydney CBD", "North Sydney", "Parramatta", "Macquarie Park", "Chatswood", "Surry Hills", "Pyrmont", "Hills District", "Liverpool", "Penrith", "Wollongong", "Newcastle"]
+      },
+      "phoneNumber": "+61 892884503",
+      "address": "Sydney clients served remotely + regular on-site visits",
+      "testimonial": {
+        "quote": "Sydney agencies quoted us $95,000 for our CRM. Rudram built a better one — fully integrated with Xero and our existing tools — for $32,000. The team was easy to work with, delivered fortnightly demos, and the system has been rock solid since launch.",
+        "name": "Amanda H.",
+        "role": "COO",
+        "company": "Sydney Professional Services Firm, NSW"
+      },
+      "cta": { "headline": "Sydney Businesses: Stop Overpaying for Software That Almost Fits.", "subheadline": "Fixed-price quote within 48 hours. Australian-built, 100% code ownership." }
+    },
+
+    "melbourne": {
+      "cityName": "Melbourne",
+      "state": "VIC",
+      "slug": "melbourne",
+      "meta": {
+        "title": "App Development & Custom Software Melbourne | Mobile Apps Melbourne | Rudram",
+        "description": "Custom iOS & Android apps and business software for Melbourne businesses. From $14,999. Fixed pricing, 100% code ownership, 6 months support. Serving Melbourne CBD & Victoria."
+      },
+      "hero": {
+        "headline": "App & Software Development Melbourne — Fixed Price, No Surprises",
+        "subheadline": "Melbourne has more software agencies than any other Australian city — and some of the highest quotes. We cut through the noise: fixed pricing, Australian-built, fortnightly progress demos, and 6 months support on every project.",
+        "localBadge": "🇦🇺 Serving Melbourne, VIC — Regular On-Site Visits"
+      },
+      "localPresence": {
+        "headline": "Melbourne's Trusted Australian Software Partner",
+        "description": "We visit Melbourne regularly for discovery sessions, design reviews, and handovers across CBD, Southbank, Fitzroy, and Melbourne's inner suburbs.",
+        "points": [
+          "Regular on-site visits across Melbourne metro",
+          "AEST-aligned — no timezone friction",
+          "Melbourne market knowledge — retail, healthcare, hospitality, tech",
+          "100% Australian team — your data never leaves Australian infrastructure"
+        ]
+      },
+      "industries": {
+        "headline": "Melbourne Industries We Build Software For",
+        "items": [
+          { "name": "Retail & Hospitality", "description": "Custom POS integrations, loyalty apps, staff management systems, and online ordering platforms for Melbourne's thriving retail and hospitality sector.", "href": "/services/app-development/custom-software" },
+          { "name": "Healthcare & Aged Care", "description": "Patient apps, clinical dashboards, and aged care management software built to Australian privacy and compliance standards for Melbourne's large healthcare sector.", "href": "/services/app-development" },
+          { "name": "Startups & Tech Companies", "description": "Melbourne's startup ecosystem is second only to Sydney. We build React Native MVPs and SaaS platforms for Melbourne-based founders and product teams.", "href": "/services/app-development/ios-android" },
+          { "name": "Education & EdTech", "description": "Student portals, LMS platforms, and enrolment apps for Melbourne's private schools, universities, and EdTech companies.", "href": "/services/app-development/custom-software" }
+        ]
+      },
+      "suburbs": {
+        "headline": "Covering Greater Melbourne & Victoria",
+        "description": "We work with Melbourne clients across metro and regional Victoria.",
+        "list": ["Melbourne CBD", "Southbank", "Fitzroy", "Richmond", "St Kilda", "Box Hill", "Dandenong", "Frankston", "Werribee", "Geelong", "Ballarat", "Bendigo"]
+      },
+      "phoneNumber": "+61 892884503",
+      "address": "Melbourne clients served remotely + regular on-site visits",
+      "testimonial": {
+        "quote": "We'd been burned by a Melbourne agency that took 11 months and delivered half the features. Rudram scoped it in 2 hours, gave us a fixed price, demoed working software every 2 weeks, and launched in 10 weeks. Night and day difference.",
+        "name": "Sarah L.",
+        "role": "Founder",
+        "company": "Melbourne EdTech Startup, VIC"
+      },
+      "cta": { "headline": "Melbourne Businesses: Let's Build Software That Actually Delivers.", "subheadline": "Fixed-price quote within 48 hours. Fortnightly demos. 6 months support included." }
+    },
+
+    "brisbane": {
+      "cityName": "Brisbane",
+      "state": "QLD",
+      "slug": "brisbane",
+      "meta": {
+        "title": "App Development & Custom Software Brisbane | Mobile Apps Brisbane | Rudram",
+        "description": "Custom iOS & Android apps and business software for Brisbane businesses. From $14,999. Fixed pricing, 100% code ownership. Serving Brisbane CBD, Gold Coast & South East Queensland."
+      },
+      "hero": {
+        "headline": "App & Software Development Brisbane — Built Right, Priced Fairly",
+        "subheadline": "Brisbane's economy is booming — construction, healthcare, tourism, and tech are all growing. Custom software should help you scale that growth, not hold you back with bloated scope and offshore mismanagement. Fixed price. Australian-built. Delivered.",
+        "localBadge": "🇦🇺 Serving Brisbane, QLD — On-Site Visits Available"
+      },
+      "localPresence": {
+        "headline": "Serving Brisbane & South East Queensland",
+        "description": "We visit Brisbane for project kick-offs and key milestones, covering CBD, Fortitude Valley, Southbank, and South East Queensland including Gold Coast and Sunshine Coast.",
+        "points": [
+          "On-site visits to Brisbane & South East QLD available",
+          "AEST-aligned — same timezone as Brisbane",
+          "Strong focus on Brisbane's construction, healthcare, and tourism sectors",
+          "Australian-built software — your data stays in Australian infrastructure"
+        ]
+      },
+      "industries": {
+        "headline": "Brisbane Industries We Build Software For",
+        "items": [
+          { "name": "Construction & Trades", "description": "Job management, quoting, scheduling, and site compliance software for Brisbane's booming construction and trades sector.", "href": "/services/app-development/custom-software" },
+          { "name": "Healthcare & Allied Health", "description": "Patient management, appointment apps, and telehealth solutions for Brisbane's growing healthcare sector including Logan, Ipswich, and Moreton Bay.", "href": "/services/app-development" },
+          { "name": "Tourism & Hospitality", "description": "Booking systems, guest experience apps, and property management software for Brisbane's tourism and hospitality businesses.", "href": "/services/app-development/custom-software" },
+          { "name": "Startups", "description": "React Native MVPs for Brisbane's emerging startup ecosystem. Launch on both iOS and Android from $14,999 — without rebuilding later.", "href": "/services/app-development/ios-android" }
+        ]
+      },
+      "suburbs": {
+        "headline": "Covering Greater Brisbane & South East QLD",
+        "description": "We serve businesses across the greater Brisbane area and South East Queensland.",
+        "list": ["Brisbane CBD", "Fortitude Valley", "Southbank", "New Farm", "Logan", "Ipswich", "Moreton Bay", "Redlands", "Gold Coast", "Sunshine Coast", "Springfield", "Toowoomba"]
+      },
+      "phoneNumber": "+61 892884503",
+      "address": "Brisbane clients served remotely + on-site visits available",
+      "testimonial": {
+        "quote": "Our Brisbane construction business was running 4 separate tools. Rudram replaced them all with one custom job management system, integrated with Xero. We saved 20 hours of admin per week and our invoices go out same day now.",
+        "name": "Jason R.",
+        "role": "Managing Director",
+        "company": "Brisbane Construction Group, QLD"
+      },
+      "cta": { "headline": "Brisbane Is Growing Fast — Your Software Should Keep Up.", "subheadline": "Fixed-price quote within 48 hours. Australian-built, 100% IP ownership." }
+    },
+
+    "adelaide": {
+      "cityName": "Adelaide",
+      "state": "SA",
+      "slug": "adelaide",
+      "meta": {
+        "title": "App Development & Custom Software Adelaide | Mobile Apps Adelaide | Rudram",
+        "description": "Custom iOS & Android apps and business software for Adelaide businesses. From $14,999. Fixed pricing, 100% code ownership. Serving Adelaide CBD, manufacturing, defence & healthcare."
+      },
+      "hero": {
+        "headline": "App & Software Development Adelaide — Honest Quotes, Real Delivery",
+        "subheadline": "Adelaide businesses have been underserved by software agencies for too long — forced to go interstate or offshore. We deliver Australian-built, fixed-price software directly to Adelaide businesses. No excuses, no surprises.",
+        "localBadge": "🇦🇺 Serving Adelaide, SA — On-Site Visits Available"
+      },
+      "localPresence": {
+        "headline": "Committed to Adelaide's Business Community",
+        "description": "We visit Adelaide for discovery sessions and key milestones, serving businesses across Adelaide CBD, Norwood, Glenelg, and the greater metropolitan area.",
+        "points": [
+          "On-site visits available across Adelaide metro",
+          "ACST-aware scheduling — no timezone confusion",
+          "Understanding of Adelaide's manufacturing, defence, and healthcare sectors",
+          "Same fixed-price and code ownership guarantees as all Rudram projects"
+        ]
+      },
+      "industries": {
+        "headline": "Adelaide Industries We Build Software For",
+        "items": [
+          { "name": "Manufacturing & Industrial", "description": "Custom production tracking, quality management, and supply chain software for Adelaide's manufacturing sector — including defence industry suppliers.", "href": "/services/app-development/custom-software" },
+          { "name": "Healthcare & Aged Care", "description": "Patient management systems, clinical apps, and aged care software for Adelaide's healthcare sector, built to Australian privacy standards.", "href": "/services/app-development" },
+          { "name": "Education & RTOs", "description": "Student portals, enrolment systems, and assessment platforms for Adelaide's private schools, universities, and registered training organisations.", "href": "/services/app-development/custom-software" },
+          { "name": "Professional Services", "description": "Custom CRMs, document management, and client portals for Adelaide's accountants, law firms, and financial advisors.", "href": "/services/app-development/crm" }
+        ]
+      },
+      "suburbs": {
+        "headline": "Serving Greater Adelaide & South Australia",
+        "description": "We work with Adelaide clients across metropolitan SA and regional areas.",
+        "list": ["Adelaide CBD", "Norwood", "Glenelg", "Prospect", "Unley", "Tea Tree Gully", "Salisbury", "Elizabeth", "Morphett Vale", "Mount Barker", "Whyalla", "Mount Gambier"]
+      },
+      "phoneNumber": "+61 892884503",
+      "address": "Adelaide clients served remotely + on-site visits available",
+      "testimonial": {
+        "quote": "Adelaide simply didn't have the software expertise we needed for our manufacturing compliance system. Rudram delivered exactly what we needed — on time, on budget — with on-site support during the rollout. We'll use them for every project going forward.",
+        "name": "Richard F.",
+        "role": "Plant Manager",
+        "company": "Adelaide Manufacturing Facility, SA"
+      },
+      "cta": { "headline": "Adelaide Businesses: You Don't Have to Go Interstate for Quality Software.", "subheadline": "Fixed-price quote within 48 hours. Australian-built. On-site visits available." }
+    }
+  }
+}
