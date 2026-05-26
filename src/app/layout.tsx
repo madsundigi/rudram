@@ -53,6 +53,84 @@ export const metadata: Metadata = {
   },
 };
 
+const localBusinessSchema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": "https://rudramdata.com/#business",
+  "name": "Rudram Data Solutions",
+  "alternateName": "Rudram IT Solutions",
+  "url": "https://rudramdata.com",
+  "logo": "https://rudramdata.com/images/logo.png",
+  "image": "https://rudramdata.com/images/logo.png",
+  "description": "Perth-based Australian technology company delivering data solutions, web design & development, custom mobile apps and bespoke business software. Fixed prices, Australian-owned, results guaranteed.",
+  "telephone": "+61892884503",
+  "email": "hello@rudramdata.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Level 28, 140 St George's Terrace",
+    "addressLocality": "Perth",
+    "addressRegion": "WA",
+    "postalCode": "6000",
+    "addressCountry": "AU"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -31.9535,
+    "longitude": 115.8579
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "09:00",
+      "closes": "18:00"
+    }
+  ],
+  "priceRange": "$$",
+  "currenciesAccepted": "AUD",
+  "paymentAccepted": "Cash, Credit Card, Bank Transfer",
+  "areaServed": [
+    { "@type": "City", "name": "Perth", "sameAs": "https://en.wikipedia.org/wiki/Perth,_Western_Australia" },
+    { "@type": "City", "name": "Sydney" },
+    { "@type": "City", "name": "Melbourne" },
+    { "@type": "City", "name": "Brisbane" },
+    { "@type": "City", "name": "Adelaide" }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Technology Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Web Design & Development",
+          "url": "https://rudramdata.com/services/web-development",
+          "description": "Custom website design and development for Australian businesses. From $1,499."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Mobile App & Software Development",
+          "url": "https://rudramdata.com/services/app-development",
+          "description": "iOS, Android and custom business software development. From $14,999."
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Data Solutions & Analytics",
+          "url": "https://rudramdata.com/services",
+          "description": "Data health checks, business intelligence dashboards and data strategy."
+        }
+      }
+    ]
+  }
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -60,6 +138,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+        />
+      </head>
       <body
         className={cn(
           'min-h-screen bg-background font-sans antialiased',
