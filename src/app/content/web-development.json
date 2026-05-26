@@ -1,0 +1,236 @@
+{
+  "meta": {
+    "title": "Web Design & Development Perth | Australian-Built Websites | Rudram",
+    "description": "Perth's most affordable web development agency. Fixed-price websites from $1,499. Australian-owned, data-powered, mobile-first. Serving Perth, Sydney, Melbourne, Brisbane & Adelaide."
+  },
+  "hero": {
+    "badge": "Australian-Owned & Operated — Perth, WA",
+    "headline": "Web Design & Development That Wins Clients",
+    "subheadline": "Not just a website — a business tool that ranks on Google, converts visitors, and grows with your business. Fixed prices. No surprises. 100% Australian-built.",
+    "stats": [
+      { "value": "3 Months", "label": "Free Support Included" },
+      { "value": "100%", "label": "Code Ownership — Yours Forever" },
+      { "value": "14 Days", "label": "Average Launch Time" },
+      { "value": "$0", "label": "Hidden Fees or Lock-ins" }
+    ]
+  },
+  "trustBar": [
+    { "icon": "Flag", "text": "Australian-Owned & Operated" },
+    { "icon": "Lock", "text": "Fixed-Price Quotes — No Surprises" },
+    { "icon": "Shield", "text": "3 Months Free Support" },
+    { "icon": "Key", "text": "100% Code Ownership" },
+    { "icon": "Clock", "text": "4 Business Hour Response" }
+  ],
+  "packages": {
+    "headline": "Simple, Transparent Pricing",
+    "subheadline": "No hidden fees. No lock-in contracts. Honest prices for quality Australian work.",
+    "comparisonNote": "Most Perth agencies charge $3,000–$15,000 for the same packages. We don't.",
+    "tiers": [
+      {
+        "id": "web-starter",
+        "name": "Web Starter",
+        "tagline": "Perfect for tradies, local shops & sole traders",
+        "price": "$1,499",
+        "priceNote": "One-time fixed price",
+        "highlighted": false,
+        "deliveryTime": "7–10 business days",
+        "idealFor": "Tradies, cafes, local retail, sole traders",
+        "features": [
+          "Up to 5 pages (Home, About, Services, Gallery, Contact)",
+          "Mobile-first, fully responsive design",
+          "SEO foundations — meta tags, Google indexing, sitemap",
+          "Contact form with email notifications",
+          "Google Maps & Google Business integration",
+          "Google Analytics setup",
+          "3 months free support & bug fixes",
+          "100% code & domain ownership — no lock-in"
+        ],
+        "cta": { "text": "Get Started", "href": "/contact" }
+      },
+      {
+        "id": "web-business",
+        "name": "Web Business",
+        "tagline": "For growing SMEs that need more than a brochure",
+        "price": "$3,999",
+        "priceNote": "One-time fixed price",
+        "highlighted": true,
+        "badge": "Most Popular",
+        "deliveryTime": "14–21 business days",
+        "idealFor": "Healthcare clinics, real estate agencies, professional services, retail",
+        "features": [
+          "Up to 15 pages with CMS (update content yourself)",
+          "Advanced SEO — keyword research & on-page optimisation",
+          "Booking & enquiry system built-in",
+          "Blog with SEO-optimised post structure",
+          "Third-party integrations (Xero, Calendly, CRMs)",
+          "Live performance dashboard — see your traffic & leads",
+          "Speed & Core Web Vitals optimisation",
+          "Google Business Profile optimisation",
+          "City-specific SEO landing pages included",
+          "3 months free support + priority response"
+        ],
+        "cta": { "text": "Get a Free Quote", "href": "/contact" }
+      },
+      {
+        "id": "web-enterprise",
+        "name": "Web Enterprise",
+        "tagline": "Full custom portals, platforms & web applications",
+        "price": "From $8,999",
+        "priceNote": "Custom quote based on scope",
+        "highlighted": false,
+        "deliveryTime": "4–12 weeks depending on scope",
+        "idealFor": "Mining companies, hospitals, franchise groups, ASX-listed businesses",
+        "features": [
+          "Fully custom design — no templates used",
+          "User authentication & role-based access",
+          "API integrations with any existing system",
+          "Real-time data & AI-powered dashboards",
+          "E-commerce with full inventory management",
+          "Customer & client portal",
+          "Advanced analytics & conversion tracking",
+          "Dedicated project manager assigned",
+          "Post-launch training for your team",
+          "Ongoing maintenance plans available"
+        ],
+        "cta": { "text": "Talk to Us", "href": "/contact" }
+      }
+    ]
+  },
+  "subServices": {
+    "headline": "What We Build",
+    "subheadline": "Every type of web presence — from a simple local business site to a fully custom web application.",
+    "items": [
+      {
+        "id": "business-websites",
+        "icon": "Monitor",
+        "title": "Business Websites",
+        "description": "Professional websites that represent your brand, rank on Google, and convert visitors into paying customers. Built for Australian businesses, not copied from templates.",
+        "features": ["SEO-optimised from day 1", "Mobile-first design", "Loads under 2 seconds", "Australian hosting available"]
+      },
+      {
+        "id": "ecommerce",
+        "icon": "ShoppingCart",
+        "title": "E-Commerce Websites",
+        "description": "Sell online with confidence. Custom Shopify builds or fully bespoke e-commerce platforms with inventory management, Australian payment gateways, and sales analytics built in.",
+        "features": ["Stripe, PayPal & Afterpay", "Inventory management", "Abandoned cart recovery", "Sales analytics dashboard"]
+      },
+      {
+        "id": "web-apps",
+        "icon": "Layers",
+        "title": "Web Applications & Portals",
+        "description": "Booking portals, client dashboards, staff management tools — custom web apps that replace expensive off-the-shelf software and fit your exact workflow.",
+        "features": ["User login & permissions", "Real-time data", "Custom workflows", "API integrations"]
+      },
+      {
+        "id": "seo-content",
+        "icon": "Search",
+        "title": "SEO & Content Strategy",
+        "description": "Rank on Google for the searches that matter to your Australian customers. Local SEO, suburb targeting, and content that converts — not just empty traffic.",
+        "features": ["Local SEO (suburb & city targeting)", "Google Business Profile setup", "Keyword research (Australian)", "Monthly performance reports"]
+      }
+    ]
+  },
+  "industries": {
+    "headline": "Built for Your Industry",
+    "subheadline": "We don't build generic websites. Every project is tailored to how your industry's customers search, compare, and buy in Australia.",
+    "items": [
+      {
+        "id": "trades",
+        "icon": "Wrench",
+        "title": "Trades & Construction",
+        "description": "Perth tradies are losing thousands in jobs to competitors with better websites. We build fast, mobile-first sites that rank for 'plumber near me', 'electrician Perth' and turn searchers into booked jobs.",
+        "outcome": "Avg. 40+ new enquiries per month from organic search"
+      },
+      {
+        "id": "healthcare",
+        "icon": "Heart",
+        "title": "Healthcare & Allied Health",
+        "description": "AHPRA-compliant websites for GPs, physios, dentists, psychologists and specialists. Online booking integration, patient information pages, and suburb-specific SEO to attract new patients.",
+        "outcome": "24/7 online bookings, reduced no-shows by avg. 28%"
+      },
+      {
+        "id": "real-estate",
+        "icon": "Home",
+        "title": "Real Estate & Property",
+        "description": "Property listing portals, agent profiles, suburb landing pages, and lead capture systems. Built to rank for suburb-specific searches and convert property seekers into genuine enquiries.",
+        "outcome": "50% faster lead response with automated enquiry routing"
+      },
+      {
+        "id": "professional-services",
+        "icon": "Briefcase",
+        "title": "Professional Services",
+        "description": "Accountants, lawyers, financial advisors, mortgage brokers — credibility is everything. We build authority websites with client portals, reviews, and compliance-friendly content.",
+        "outcome": "Authority positioning that attracts higher-value clients"
+      }
+    ]
+  },
+  "process": {
+    "headline": "How We Work",
+    "subheadline": "A clear, predictable process — so you always know what's happening and when.",
+    "steps": [
+      { "step": 1, "title": "Free Discovery Call", "description": "30-minute chat to understand your business, goals, and what success looks like. No sales pitch — just clarity on what you need." },
+      { "step": 2, "title": "Fixed Quote in 24 Hours", "description": "You'll receive a detailed, fixed-price quote within one business day. No vague estimates. No hourly billing surprises. Ever." },
+      { "step": 3, "title": "Design & Build", "description": "We design, build, and keep you updated at every milestone. You review and give feedback before anything goes live." },
+      { "step": 4, "title": "Launch & Training", "description": "We launch your site, set up analytics, submit to Google, and train your team to manage content confidently." },
+      { "step": 5, "title": "3 Months Free Support", "description": "After launch, we're still here. Bug fixes, small changes, performance checks — all included free for 3 months." }
+    ]
+  },
+  "techStack": {
+    "headline": "Built With World-Class Technology",
+    "items": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Firebase", "AWS", "Vercel", "Shopify", "WordPress"]
+  },
+  "cities": {
+    "headline": "Serving Australian Businesses Nationwide",
+    "subheadline": "Remote-first with regular on-site visits available. We've built websites for businesses across every major Australian city.",
+    "locations": [
+      { "city": "Perth", "state": "WA", "note": "Our home base — same-day response, on-site available" },
+      { "city": "Sydney", "state": "NSW", "note": "Regular visits, fast turnaround" },
+      { "city": "Melbourne", "state": "VIC", "note": "Regular visits, fast turnaround" },
+      { "city": "Brisbane", "state": "QLD", "note": "Remote-first with on-site available" },
+      { "city": "Adelaide", "state": "SA", "note": "Remote-first with on-site available" }
+    ]
+  },
+  "commitments": {
+    "headline": "Our Commitments to Every Client",
+    "items": [
+      { "icon": "FileText", "title": "Fixed-Price Contract", "description": "What we quote is what you pay. No scope creep charges, no surprise invoices at the end." },
+      { "icon": "Key", "title": "You Own Everything", "description": "Domain, hosting, code, content — 100% yours. No lock-in, no monthly ransom fees to us." },
+      { "icon": "Clock", "title": "On-Time Delivery", "description": "We commit to a launch date and we hit it. If we're late, we discount — that's our promise." },
+      { "icon": "Shield", "title": "NDA & Data Privacy", "description": "We sign NDAs with every client. Your business information stays in secure environments, always." },
+      { "icon": "Headphones", "title": "Real Humans, Fast Response", "description": "Direct line to your developer. Response within 4 business hours, guaranteed — not a chatbot." },
+      { "icon": "TrendingUp", "title": "Results, Not Just Deliverables", "description": "We measure success by enquiries, rankings, and revenue — not just whether the site is live." }
+    ]
+  },
+  "faq": [
+    {
+      "question": "How much does a website cost in Australia?",
+      "answer": "Most Perth web agencies charge $3,000–$15,000 for a standard business website. Rudram's Web Starter is $1,499 fixed — same quality, a fraction of the cost. Our Business package is $3,999, and custom enterprise platforms start from $8,999."
+    },
+    {
+      "question": "How long does it take to build a website?",
+      "answer": "Our Web Starter package takes 7–10 business days. Web Business packages take 14–21 days. Enterprise projects are scoped individually but typically 4–12 weeks. We give you a firm launch date upfront and we stick to it."
+    },
+    {
+      "question": "Will my website rank on Google?",
+      "answer": "Every package includes SEO foundations — meta tags, Google indexing, sitemap, and speed optimisation. Our Business and Enterprise packages include full keyword research, on-page SEO, and Google Business Profile optimisation targeted to your city and industry."
+    },
+    {
+      "question": "Do I own my website after it's built?",
+      "answer": "100% yes. The domain, hosting account, code, and all content is yours from the day we launch. No monthly fees to Rudram unless you choose an ongoing maintenance plan. No lock-in, ever."
+    },
+    {
+      "question": "Can you redesign or improve my existing website?",
+      "answer": "Absolutely. We can redesign, rebuild, or simply improve your existing site. We'll audit it for free and tell you exactly what's working, what's not, and what the fastest path to better results looks like."
+    },
+    {
+      "question": "Do you build websites for tradies and small businesses?",
+      "answer": "This is our specialty. Tradies, small clinics, local retailers — businesses that need a professional online presence without the big-agency price tag. Our $1,499 Web Starter is designed exactly for this market."
+    }
+  ],
+  "cta": {
+    "headline": "Ready to Get a Website That Actually Works for Your Business?",
+    "subheadline": "Fixed-price quote within 24 hours. No obligation, no sales pressure — just straight answers.",
+    "primaryCta": { "text": "Get Your Free Quote", "href": "/contact" },
+    "secondaryCta": { "text": "Book a 30-Min Call", "href": "/contact" }
+  }
+}

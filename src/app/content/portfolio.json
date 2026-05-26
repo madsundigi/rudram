@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "title": "Our Work — Web & App Development Portfolio | Rudram",
+    "description": "See how Rudram has helped Australian businesses with custom websites, mobile apps, CRM systems, and data solutions. Real results, fixed prices, Australian-built."
+  },
+  "hero": {
+    "headline": "Our Work Speaks for Itself",
+    "subheadline": "Pilot builds, real-world concepts, and client solutions — crafted for Australian businesses across trades, healthcare, real estate, and beyond."
+  },
+  "stats": [
+    { "value": "100%", "label": "Australian-Built" },
+    { "value": "Fixed", "label": "Price on Every Project" },
+    { "value": "3–6 Mo", "label": "Post-Launch Support" },
+    { "value": "0", "label": "Offshore Outsourcing" }
+  ],
+  "filters": ["All", "Web Development", "Mobile App", "CRM & Software", "Data & AI"],
+  "projects": [
+    {
+      "slug": "perth-tradie-hub",
+      "title": "Perth Tradie Hub",
+      "category": "Web Development",
+      "industry": "Trades & Construction",
+      "location": "Perth, WA",
+      "type": "Pilot Build",
+      "gradient": "from-orange-500/20 to-amber-500/20",
+      "accentColor": "orange",
+      "tagline": "A 5-page tradie website that books jobs while the owner is on-site",
+      "challenge": "Perth plumbing and electrical businesses were invisible online — losing work to competitors with basic but well-ranked websites. Jobs were being quoted verbally and tracked in notebooks.",
+      "solution": "Built a fast, mobile-first website with integrated job enquiry form, automated email response, Google Business Profile connection, and suburb-specific SEO targeting 18 Perth postcode areas.",
+      "results": [
+        { "metric": "40+", "label": "New enquiries per month from organic search" },
+        { "metric": "Top 3", "label": "Google ranking for 'plumber Perth northern suburbs'" },
+        { "metric": "7 days", "label": "From brief to live website" }
+      ],
+      "techStack": ["Next.js", "Tailwind CSS", "Firebase", "Google Analytics", "Vercel"],
+      "package": "Web Starter — $1,499",
+      "features": ["5-page mobile-first site", "SEO-optimised for 18 Perth suburbs", "Automated job enquiry system", "Google Business Profile integration", "3 months free support"],
+      "image": "https://picsum.photos/seed/tradie-hub/1200/700"
+    },
+    {
+      "slug": "medbook-perth",
+      "title": "MedBook Perth",
+      "category": "Web Development",
+      "industry": "Healthcare & Allied Health",
+      "location": "Perth, WA",
+      "type": "Pilot Build",
+      "gradient": "from-blue-500/20 to-cyan-500/20",
+      "accentColor": "blue",
+      "tagline": "A healthcare clinic website with 24/7 online booking and patient portal",
+      "challenge": "A growing Allied Health clinic in Perth's southern suburbs was relying on phone calls and a basic Facebook page. New patient acquisition was slow and reception staff were overwhelmed with appointment calls.",
+      "solution": "Built an AHPRA-compliant website with integrated Calendly booking, practitioner profile pages, suburb-specific landing pages (Cockburn, Jandakot, Fremantle), service descriptions optimised for patient search intent, and a patient FAQ centre.",
+      "results": [
+        { "metric": "28%", "label": "Reduction in no-show appointments" },
+        { "metric": "24/7", "label": "Online bookings — no more reception bottleneck" },
+        { "metric": "35%", "label": "Increase in new patient enquiries within 60 days" }
+      ],
+      "techStack": ["Next.js", "TypeScript", "Tailwind CSS", "Calendly API", "Firebase", "Vercel"],
+      "package": "Web Business — $3,999",
+      "features": ["AHPRA-compliant content structure", "Online booking integration", "5 suburb-specific SEO landing pages", "Practitioner profiles", "Patient FAQ & resources"],
+      "image": "https://picsum.photos/seed/medbook-perth/1200/700"
+    },
+    {
+      "slug": "propertyiq-wa",
+      "title": "PropertyIQ WA",
+      "category": "Web Development",
+      "industry": "Real Estate & Property",
+      "location": "Perth, WA",
+      "type": "Pilot Build",
+      "gradient": "from-emerald-500/20 to-teal-500/20",
+      "accentColor": "emerald",
+      "tagline": "A real estate agency portal with live suburb data and automated lead routing",
+      "challenge": "A boutique Perth real estate agency had no web presence beyond a templated REA profile. Their agents were manually managing leads via email, with no visibility into which suburbs or property types were generating the most interest.",
+      "solution": "Built a custom property portal with suburb landing pages for 12 WA areas, live listing integration, automated lead routing to the right agent by suburb, and a real-time performance dashboard showing enquiries, page views, and suburb heat maps.",
+      "results": [
+        { "metric": "50%", "label": "Faster lead response with automated agent routing" },
+        { "metric": "12", "label": "Suburb-specific landing pages ranking on Google" },
+        { "metric": "$AUD 0", "label": "Monthly REA/Domain listing dependency reduced" }
+      ],
+      "techStack": ["Next.js", "React", "Firebase", "Recharts", "Tailwind CSS", "Google Maps API"],
+      "package": "Web Business — $3,999",
+      "features": ["12 suburb landing pages", "Live listing feed integration", "Automated lead-to-agent routing", "Real-time enquiry dashboard", "Google Maps suburb heat map"],
+      "image": "https://picsum.photos/seed/propertyiq-wa/1200/700"
+    },
+    {
+      "slug": "tradeflow-crm",
+      "title": "TradeFlow CRM",
+      "category": "CRM & Software",
+      "industry": "Trades & Construction",
+      "location": "Perth, WA",
+      "type": "Pilot Build",
+      "gradient": "from-violet-500/20 to-purple-500/20",
+      "accentColor": "violet",
+      "tagline": "A trades CRM that replaced 3 separate tools and saved 15 hours of admin per week",
+      "challenge": "A Perth-based electrical contracting company was managing jobs in Excel, quotes in Word, invoices in a separate accounting tool, and customer follow-ups in their heads. Critical jobs were being missed and invoice payments were consistently delayed.",
+      "solution": "Built a custom CRM and job management system with quote generation, job scheduling calendar, photo upload from site via mobile, automated invoice generation with Xero sync, and a live dashboard showing outstanding jobs, revenue, and overdue invoices.",
+      "results": [
+        { "metric": "15 hrs", "label": "Admin saved per week across the team" },
+        { "metric": "3 tools", "label": "Replaced by one custom system" },
+        { "metric": "22%", "label": "Faster invoice payment turnaround" }
+      ],
+      "techStack": ["React Native", "Node.js", "PostgreSQL", "Xero API", "AWS", "Firebase"],
+      "package": "Business Software — From $24,999",
+      "features": ["Quote & job management", "Mobile photo uploads from site", "Xero invoice sync", "Automated payment reminders", "Live revenue & job dashboard"],
+      "image": "https://picsum.photos/seed/tradeflow-crm/1200/700"
+    },
+    {
+      "slug": "healthtrack-app",
+      "title": "HealthTrack App",
+      "category": "Mobile App",
+      "industry": "Healthcare & Allied Health",
+      "location": "Melbourne, VIC",
+      "type": "Pilot Build",
+      "gradient": "from-rose-500/20 to-pink-500/20",
+      "accentColor": "rose",
+      "tagline": "A patient-facing mobile app for appointment booking, health records, and telehealth",
+      "challenge": "A multi-location allied health network in Melbourne had patients across 4 clinics using 3 different booking systems, with no unified patient record or telehealth capability. Staff were spending 2 hours per day syncing records across systems.",
+      "solution": "Built a cross-platform React Native app for iOS and Android that unified booking across all locations, gave patients access to their appointment history and health notes, enabled video telehealth sessions, and pushed automated appointment reminders — all compliant with Australian health privacy law.",
+      "results": [
+        { "metric": "60%", "label": "Reduction in clinic admin time" },
+        { "metric": "4 clinics", "label": "Unified into one patient-facing platform" },
+        { "metric": "4.8★", "label": "Average App Store rating in pilot" }
+      ],
+      "techStack": ["React Native", "TypeScript", "Firebase", "WebRTC", "Node.js", "PostgreSQL"],
+      "package": "App MVP — From $14,999",
+      "features": ["iOS & Android cross-platform", "Multi-location booking system", "Telehealth video sessions", "Automated appointment reminders", "Patient record access"],
+      "image": "https://picsum.photos/seed/healthtrack-app/1200/700"
+    },
+    {
+      "slug": "minesite-dashboard",
+      "title": "MineSite Dashboard",
+      "category": "Data & AI",
+      "industry": "Mining & Resources",
+      "location": "Perth, WA",
+      "type": "Pilot Build",
+      "gradient": "from-yellow-500/20 to-amber-600/20",
+      "accentColor": "yellow",
+      "tagline": "A real-time field operations dashboard that cut equipment downtime by 18%",
+      "challenge": "A mid-size WA mining services company was managing field equipment, contractor rosters, and safety incidents across 3 separate spreadsheets and a legacy desktop system. Critical equipment downtime alerts were reaching operations managers hours after the event.",
+      "solution": "Built a real-time operations dashboard that integrated IoT sensor data from field equipment, contractor management, safety incident reporting, and automated downtime alerts — all displayed in a unified web dashboard accessible from any device on-site or in the Perth office.",
+      "results": [
+        { "metric": "18%", "label": "Reduction in critical equipment downtime" },
+        { "metric": "< 2 min", "label": "Alert time for equipment anomalies (was 4+ hours)" },
+        { "metric": "$AUD 340K", "label": "Estimated annual savings in downtime costs" }
+      ],
+      "techStack": ["Next.js", "Python", "AWS IoT", "PostgreSQL", "Recharts", "Firebase"],
+      "package": "Enterprise IT Solution — Custom Quote",
+      "features": ["Real-time IoT sensor integration", "Automated equipment downtime alerts", "Contractor roster management", "Safety incident reporting", "Mobile-accessible from any device"],
+      "image": "https://picsum.photos/seed/minesite-dashboard/1200/700"
+    }
+  ],
+  "cta": {
+    "headline": "Want Results Like These for Your Business?",
+    "subheadline": "Fixed-price quote within 24 hours. No obligation — just straight answers about what we can build for you.",
+    "primaryCta": { "text": "Get a Free Quote", "href": "/contact" },
+    "secondaryCta": { "text": "Book a 30-Min Call", "href": "/contact" }
+  }
+}

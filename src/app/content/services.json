@@ -53,6 +53,42 @@
                 "text": "Book Advisory Session",
                 "href": "#contact"
             }
+        },
+        {
+            "id": "web-development",
+            "title": "Web Design & Development",
+            "description": "Australian-built websites that rank on Google, convert visitors, and grow with your business. Fixed prices from $1,499 — no hidden fees, no lock-ins.",
+            "icon": "Globe",
+            "detailPageHref": "/services/web-development",
+            "keyPoints": [
+                { "text": "Fixed-price packages from $1,499 — below every Perth competitor", "icon": "PriceTag" },
+                { "text": "SEO built-in from day 1 — rank for your city and industry", "icon": "Search" },
+                { "text": "Mobile-first, fast-loading, Australian-hosted options", "icon": "Mobile" },
+                { "text": "3 months free support + 100% code ownership", "icon": "Support" }
+            ],
+            "valueProposition": "A website that works as hard as you do — built by an Australian team, at a price that makes sense.",
+            "cta": {
+                "text": "See Web Development Packages",
+                "href": "/services/web-development"
+            }
+        },
+        {
+            "id": "app-development",
+            "title": "Mobile Apps & Custom Software",
+            "description": "iOS & Android apps, custom CRM systems, and bespoke business software built for Australian companies. One Australian team, fixed pricing, 100% IP ownership.",
+            "icon": "Smartphone",
+            "detailPageHref": "/services/app-development",
+            "keyPoints": [
+                { "text": "Cross-platform iOS & Android apps from $14,999", "icon": "AppStore" },
+                { "text": "Custom CRM & business software from $24,999", "icon": "CRM" },
+                { "text": "Integrates with Xero, MYOB, Salesforce, Shopify", "icon": "Integration" },
+                { "text": "6 months post-launch support + 100% IP ownership", "icon": "IP" }
+            ],
+            "valueProposition": "Stop paying monthly fees for software that almost fits. Own software built exactly for how your business works.",
+            "cta": {
+                "text": "See App & Software Packages",
+                "href": "/services/app-development"
+            }
         }
     ],
     "ctaBanner": {

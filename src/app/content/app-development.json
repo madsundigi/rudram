@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "title": "Mobile App & Custom Software Development Australia | Rudram",
+    "description": "Custom iOS & Android apps from $14,999. CRM development, business management software, and personalised IT solutions for Australian companies. Perth-based team, fixed pricing, 100% code ownership."
+  },
+  "hero": {
+    "badge": "Australian-Owned & Operated — Perth, WA",
+    "headline": "Mobile Apps & Custom Software Built for Australian Business",
+    "subheadline": "iOS. Android. Custom CRM. Business Software. Whatever your business needs built — we build it right, on time, and on budget. With data & AI included as standard.",
+    "stats": [
+      { "value": "iOS + Android", "label": "One Build, Two Platforms" },
+      { "value": "100%", "label": "IP & Code Ownership — Yours" },
+      { "value": "6 Months", "label": "Post-Launch Support" },
+      { "value": "Fixed", "label": "Price — No Hourly Surprises" }
+    ]
+  },
+  "trustBar": [
+    { "icon": "Flag", "text": "Australian-Owned & Operated" },
+    { "icon": "Lock", "text": "Fixed-Price Quotes" },
+    { "icon": "Shield", "text": "6 Months Free Support" },
+    { "icon": "Key", "text": "100% IP Ownership" },
+    { "icon": "Clock", "text": "4 Business Hour Response" }
+  ],
+  "packages": {
+    "headline": "Clear, Fixed Pricing for Every Stage",
+    "subheadline": "Australian app development firms typically charge $50,000–$200,000. We deliver the same quality for less — with no compromises on code or security.",
+    "comparisonNote": "Australian app dev market average: $50,000–$200,000 per project. Our clients save 40–60% without sacrificing quality.",
+    "tiers": [
+      {
+        "id": "app-mvp",
+        "name": "App MVP",
+        "tagline": "Launch fast, validate early, scale when ready",
+        "price": "From $14,999",
+        "priceNote": "Fixed price for defined scope",
+        "highlighted": false,
+        "deliveryTime": "6–10 weeks",
+        "idealFor": "Startups, businesses testing a new product or service idea",
+        "features": [
+          "iOS & Android from one codebase (React Native)",
+          "Core feature set — up to 8 screens",
+          "User authentication (email, Google, Apple login)",
+          "Push notifications",
+          "Basic analytics dashboard built-in",
+          "App Store & Google Play submission",
+          "2 rounds of design revisions",
+          "6 months post-launch bug fixes",
+          "100% code ownership — no vendor lock-in"
+        ],
+        "cta": { "text": "Get a Free Quote", "href": "/contact" }
+      },
+      {
+        "id": "app-business",
+        "name": "Business Software & CRM",
+        "tagline": "Replace off-the-shelf software with something built for you",
+        "price": "From $24,999",
+        "priceNote": "Fixed price for defined scope",
+        "highlighted": true,
+        "badge": "Most Popular",
+        "deliveryTime": "8–16 weeks",
+        "idealFor": "SMEs, professional services, healthcare, real estate, trades businesses",
+        "features": [
+          "Custom CRM or business management system",
+          "Role-based access — staff, managers, admins",
+          "Automated workflows & notifications",
+          "Integration with Xero, MYOB, Salesforce, Shopify",
+          "Real-time reporting & data dashboards",
+          "Document management & e-signatures",
+          "Customer / client portal",
+          "Staff scheduling & job management",
+          "6 months full support + training",
+          "Ongoing maintenance plans available"
+        ],
+        "cta": { "text": "Get a Free Quote", "href": "/contact" }
+      },
+      {
+        "id": "app-enterprise",
+        "name": "Enterprise IT Solution",
+        "tagline": "End-to-end digital transformation for larger organisations",
+        "price": "Custom Quote",
+        "priceNote": "Scoped to your exact requirements",
+        "highlighted": false,
+        "deliveryTime": "12–24 weeks depending on scope",
+        "idealFor": "Multi-location businesses, mining & resources, healthcare networks, ASX-listed companies",
+        "features": [
+          "Full enterprise architecture design",
+          "Multi-platform (web + iOS + Android)",
+          "ERP / legacy system integration",
+          "AI & machine learning features",
+          "Advanced security & compliance (ISO 27001 aligned)",
+          "Real-time data pipelines & analytics",
+          "Scalable cloud infrastructure (AWS / Azure)",
+          "Dedicated project manager & technical lead",
+          "Full team training & documentation",
+          "12 months post-launch support SLA"
+        ],
+        "cta": { "text": "Book a Discovery Call", "href": "/contact" }
+      }
+    ]
+  },
+  "subServices": {
+    "headline": "What We Build",
+    "subheadline": "From consumer-facing mobile apps to complex back-office software — built by an Australian team that understands your market.",
+    "items": [
+      {
+        "id": "mobile-apps",
+        "icon": "Smartphone",
+        "title": "iOS & Android Mobile Apps",
+        "description": "Cross-platform mobile apps built with React Native — one codebase, two platforms, lower cost. From consumer apps to internal staff tools, built to App Store and Google Play standards.",
+        "features": ["Cross-platform (iOS + Android)", "Offline capability", "Push notifications", "App Store submission"]
+      },
+      {
+        "id": "crm",
+        "icon": "Users",
+        "title": "Custom CRM Systems",
+        "description": "Stop paying monthly fees for software that doesn't quite fit. We build CRMs around your exact sales process, team structure, and reporting needs — owned by you, forever.",
+        "features": ["Lead & pipeline management", "Automated follow-ups", "Custom reports & dashboards", "Integrates with your existing tools"]
+      },
+      {
+        "id": "business-software",
+        "icon": "Settings",
+        "title": "Business Management Software",
+        "description": "Job management, staff scheduling, inventory systems, client portals — bespoke software that replaces 3–5 separate tools your team currently hates and stitches together manually.",
+        "features": ["Job & project tracking", "Staff & scheduling tools", "Inventory & asset management", "Client & supplier portals"]
+      },
+      {
+        "id": "ai-powered",
+        "icon": "Cpu",
+        "title": "AI-Powered Applications",
+        "description": "Every app and software we build includes data analytics as standard. We also build AI-native features — predictive insights, automation, smart recommendations — powered by your own business data.",
+        "features": ["Predictive analytics", "Process automation", "Smart recommendations", "Natural language search"]
+      }
+    ]
+  },
+  "industries": {
+    "headline": "Industry Expertise",
+    "subheadline": "We build software for industries where generic off-the-shelf tools fall short — because your workflow is not the same as everyone else's.",
+    "items": [
+      {
+        "id": "trades",
+        "icon": "Wrench",
+        "title": "Trades & Construction",
+        "description": "Job management apps that tradies actually use. Quote generation, job scheduling, photo uploads from site, invoice creation, and Xero sync — all in one app built for how tradies work.",
+        "outcome": "Avg. 15 hours saved per week on admin per tradie"
+      },
+      {
+        "id": "healthcare",
+        "icon": "Heart",
+        "title": "Healthcare & Allied Health",
+        "description": "Patient management systems, appointment apps, telehealth platforms, and clinical dashboards — built to Australian healthcare privacy standards and integrated with Medicare & AHPRA requirements.",
+        "outcome": "Clinic admin time reduced by avg. 60%"
+      },
+      {
+        "id": "real-estate",
+        "icon": "Home",
+        "title": "Real Estate & Property",
+        "description": "Property management platforms, inspection apps, tenant portals, and lead tracking CRMs. Custom-built for Australian property law and agent workflows — not adapted from US templates.",
+        "outcome": "40% increase in agent productivity reported by clients"
+      },
+      {
+        "id": "mining-resources",
+        "icon": "HardHat",
+        "title": "Mining & Resources",
+        "description": "WA's mining sector needs custom software built for compliance, safety, and remote operations. Field data collection apps, contractor management, safety incident reporting, and real-time dashboards.",
+        "outcome": "Critical asset downtime reduced by avg. 15% with real-time monitoring"
+      }
+    ]
+  },
+  "process": {
+    "headline": "How We Deliver",
+    "subheadline": "A structured delivery process that keeps you informed, in control, and confident — from discovery to launch.",
+    "steps": [
+      { "step": 1, "title": "Discovery & Scoping", "description": "We map your requirements, user flows, and success metrics. You receive a detailed project spec and fixed quote — no ambiguity." },
+      { "step": 2, "title": "Design & Prototype", "description": "Interactive prototypes before a line of code is written. You see and test the experience before we build it." },
+      { "step": 3, "title": "Agile Build", "description": "Fortnightly demos of working software. You can see progress, give feedback, and stay in control throughout the build." },
+      { "step": 4, "title": "Testing & Launch", "description": "Comprehensive QA across devices and edge cases. We handle App Store / Google Play submission or server deployment." },
+      { "step": 5, "title": "Training & Handover", "description": "Your team gets trained on the system. Full documentation provided. 6 months of support from launch day." }
+    ]
+  },
+  "techStack": {
+    "headline": "Technology Stack",
+    "subheadline": "Enterprise-grade technology, right-sized for Australian businesses.",
+    "items": [
+      { "category": "Mobile", "techs": ["React Native", "Swift", "Kotlin"] },
+      { "category": "Web Backend", "techs": ["Node.js", "Python", "Next.js"] },
+      { "category": "Database", "techs": ["PostgreSQL", "Firebase", "MongoDB"] },
+      { "category": "Cloud", "techs": ["AWS", "Azure", "Google Cloud"] },
+      { "category": "Integrations", "techs": ["Xero", "MYOB", "Salesforce", "Shopify", "Stripe"] }
+    ]
+  },
+  "cities": {
+    "headline": "Serving Businesses Across Australia",
+    "subheadline": "We work remotely with clients across every state, with regular on-site visits for project kick-offs and key milestones.",
+    "locations": [
+      { "city": "Perth", "state": "WA", "note": "Our home base — same-day response, on-site available. Mining & resources specialist." },
+      { "city": "Sydney", "state": "NSW", "note": "Regular on-site visits. Fintech, professional services & startup focus." },
+      { "city": "Melbourne", "state": "VIC", "note": "Regular on-site visits. Healthcare, retail & enterprise focus." },
+      { "city": "Brisbane", "state": "QLD", "note": "Remote-first with on-site available. Construction, trades & healthcare." },
+      { "city": "Adelaide", "state": "SA", "note": "Remote-first with on-site available. Manufacturing & defence sector." }
+    ]
+  },
+  "commitments": {
+    "headline": "What You Can Count On",
+    "items": [
+      { "icon": "FileText", "title": "Fixed-Price Contract", "description": "Scope agreed upfront. Price locked in. No scope creep charges or unexpected invoices." },
+      { "icon": "Key", "title": "100% IP Ownership", "description": "Every line of code, every design asset — yours. We hand over full source code on completion." },
+      { "icon": "Shield", "title": "NDA on Day One", "description": "We sign a mutual NDA before any scoping begins. Your idea and data are protected from the first call." },
+      { "icon": "Clock", "title": "Fortnightly Progress Updates", "description": "Live demos of working software every two weeks. No black box builds where you wait months to see anything." },
+      { "icon": "Headphones", "title": "6 Months Post-Launch Support", "description": "Not 30 days. Not 90 days. Six full months of bug fixes and support included in every project." },
+      { "icon": "TrendingUp", "title": "Data & Analytics Built-In", "description": "Every app includes analytics and a performance dashboard. Understand how your software is being used from day one." }
+    ]
+  },
+  "faq": [
+    {
+      "question": "How much does it cost to build an app in Australia?",
+      "answer": "Most Australian app development agencies charge $50,000–$200,000 for a custom mobile app. Rudram's App MVP starts from $14,999 and our Business Software packages from $24,999 — delivering the same quality at 40–60% less cost."
+    },
+    {
+      "question": "Do you build for both iOS and Android?",
+      "answer": "Yes. We use React Native to build cross-platform apps — one codebase that runs natively on both iOS and Android. This cuts cost significantly vs. building separate apps, while delivering a native experience on both platforms."
+    },
+    {
+      "question": "Do I own the code and IP when the project is done?",
+      "answer": "Absolutely. 100% of the source code, design files, and all assets are transferred to you on completion. No vendor lock-in. No monthly licensing fees to us. You can take the code to any developer in the future."
+    },
+    {
+      "question": "How long does it take to build a custom app or CRM?",
+      "answer": "An App MVP typically takes 6–10 weeks. A custom CRM or business software system takes 8–16 weeks. Enterprise projects are scoped individually. We give you a milestone-based timeline upfront so you know exactly what happens when."
+    },
+    {
+      "question": "Can you integrate with our existing software (Xero, MYOB, Salesforce, etc.)?",
+      "answer": "Yes — integration is a core part of what we do. We regularly integrate with Xero, MYOB, Salesforce, Shopify, Stripe, and custom APIs. If your current system has an API, we can connect to it."
+    },
+    {
+      "question": "What happens after the app launches?",
+      "answer": "Every project includes 6 months of free post-launch support — bug fixes, performance monitoring, and minor adjustments. After that, we offer affordable ongoing maintenance plans so your software stays current and secure."
+    }
+  ],
+  "cta": {
+    "headline": "Ready to Build Something That Actually Fits Your Business?",
+    "subheadline": "Tell us what you need. We'll give you a fixed-price quote within 48 hours — no obligation.",
+    "primaryCta": { "text": "Get a Free Quote", "href": "/contact" },
+    "secondaryCta": { "text": "Book a Discovery Call", "href": "/contact" }
+  }
+}

@@ -9,13 +9,22 @@ import navLinks from "@/app/content/nav-links.json";
 import { useEffect, useState } from "react";
 import { Button } from "../ui/button";
 
-const footerLinks = [
+const footerServiceLinks = [
+    { href: "/services", label: "All Services" },
+    { href: "/services/web-development", label: "Web Design & Development" },
+    { href: "/services/app-development", label: "Mobile Apps & Custom Software" },
+    { href: "/services#health-check", label: "Data Health Check" },
+    { href: "/services#data-apps", label: "Interactive Data Apps" },
+    { href: "/services#strategy-advisory", label: "Data Strategy & Advisory" },
+];
+
+const footerCompanyLinks = [
     { href: "/", label: "Home" },
-    { href: "/about", label: "About Us"},
-    { href: "/#why-us", label: "Why Rudram" },
-    { href: "/services", label: "Services" },
+    { href: "/about", label: "About Us" },
+    { href: "/portfolio", label: "Portfolio" },
     { href: "/case-studies", label: "Case Stories" },
-    { href: "/contact", label: "Contact" }
+    { href: "/blog", label: "Blog" },
+    { href: "/contact", label: "Contact" },
 ];
 
 export default function Footer() {
@@ -53,8 +62,8 @@ export default function Footer() {
         </div>
       <div className="container mx-auto px-4 md:px-6 relative z-10">
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
-          {/* Left Column */}
-          <div className="md:col-span-4 flex flex-col items-center md:items-start text-center md:text-left">
+          {/* Left Column — Brand */}
+          <div className="md:col-span-3 flex flex-col items-center md:items-start text-center md:text-left">
             <Link href="/" className="flex items-center gap-2 mb-4" prefetch={false}>
               <img src="/images/logo.png" alt={`${settings.appName} logo`} width={52} height={52} className="animate-[pulse_5s_ease-in-out_infinite]" />
               <span className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-amber-200">Rudram</span>
@@ -64,18 +73,18 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Center Column */}
+          {/* Services Column */}
           <div className="md:col-span-3 flex flex-col items-center md:items-start">
-             <h3 className="text-lg font-semibold mb-4 relative text-foreground">
-                Quick Links
-                <span className="absolute -bottom-1 left-0 w-1/2 h-0.5 bg-primary animate-pulse-glow"></span>
+            <h3 className="text-lg font-semibold mb-4 relative text-foreground">
+               Services
+               <span className="absolute -bottom-1 left-0 w-1/2 h-0.5 bg-primary animate-pulse-glow"></span>
             </h3>
             <nav className="flex flex-col gap-2">
-                {footerLinks.map((link) => (
+                {footerServiceLinks.map((link) => (
                     <Link
                     key={link.href}
                     href={link.href}
-                    className="text-muted-foreground transition-colors hover:text-primary hover:translate-x-1"
+                    className="text-sm text-muted-foreground transition-colors hover:text-primary hover:translate-x-1"
                     prefetch={false}
                     >
                     {link.label}
@@ -84,8 +93,28 @@ export default function Footer() {
             </nav>
           </div>
 
-          {/* Right Column */}
-          <div className="md:col-span-5 flex flex-col items-center md:items-start">
+          {/* Company Column */}
+          <div className="md:col-span-2 flex flex-col items-center md:items-start">
+             <h3 className="text-lg font-semibold mb-4 relative text-foreground">
+                Company
+                <span className="absolute -bottom-1 left-0 w-1/2 h-0.5 bg-primary animate-pulse-glow"></span>
+            </h3>
+            <nav className="flex flex-col gap-2">
+                {footerCompanyLinks.map((link) => (
+                    <Link
+                    key={link.href}
+                    href={link.href}
+                    className="text-sm text-muted-foreground transition-colors hover:text-primary hover:translate-x-1"
+                    prefetch={false}
+                    >
+                    {link.label}
+                    </Link>
+                ))}
+            </nav>
+          </div>
+
+          {/* Right Column — Contact */}
+          <div className="md:col-span-4 flex flex-col items-center md:items-start">
             <h3 className="text-lg font-semibold mb-4 relative text-foreground">
                 Get In Touch
                 <span className="absolute -bottom-1 left-0 w-1/2 h-0.5 bg-primary animate-pulse-glow"></span>
